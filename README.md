@@ -18,6 +18,7 @@ Stack: Ubuntu 24.04 (WSL2) · ROS 2 Jazzy · Gazebo Harmonic · PX4 v1.17 SITL �
 | M3 | Search and rescue: explore, build a 3D LiDAR map, detect victims (lying / sitting), drop pins on the map | `code/m3_victims` | `code/m3_victims/demo/run_m3_demo.bat gui` |
 | M4 | The drone plans its own search route from its map: splits it into rooms, picks the fewest stops that see the unseen floor, visits each once in the shortest order (TSP) | `code/m4_search_route` | `code/m4_search_route/demo/run_m4_demo.bat gui` |
 | M5 | New rescue-site building with 3 walking people + 5 still victims: people tracked live and kept out of the 3D map, own search route, victims pinned | `code/m5_dynamic_world` | `code/m5_dynamic_world/demo/run_m5_demo.bat gui` |
+| M5+ | Bring-your-own building: give it any Gazebo world file + a start spot, the drone explores, maps, plans its route and pins victims there | `code/m5_dynamic_world` | `code/m5_dynamic_world/demo/run_custom_world.bat sample_office.sdf "4,4" ... gui` |
 
 ## M3 result (final run, Nov 23, 2026)
 4 victims hidden in the building (2 lying, 2 sitting). GPS off, no prior map.
@@ -63,6 +64,18 @@ New 24 x 18 m `rescue_site` world (6 rooms + corridor), 3 people walking the who
 | Mission time | exploration 305 s + search route 249 s = 554 s |
 
 Files: `media/m5/` (victims.csv, route plan, 2D + 3D maps, run log, video frames).
+
+## Custom world result (Nov 29, 2026): a building the drone has never seen
+`run_custom_world.bat` takes anyone's Gazebo world file, keeps their building and swaps in our PX4 physics,
+sun and ground. Tested on `sample_office.sdf` (L-shaped office, 6 rooms, 20 x 18 m, start spot 4,4, GPS off).
+
+| | Custom world |
+|---|---|
+| Victims | all 4 found, 0.04-0.32 m error, no false pins |
+| Search route | 6 areas found, 3 stops planned by the drone itself, all reached (39 m) |
+| Mission time | exploration 265 s + search route 132 s = 397 s |
+
+Files: `media/custom/sample_office/` (victims.csv, route plan, 2D + 3D maps, run log, RViz screenshot).
 
 ## Videos
 Demo videos are larger than GitHub's 100 MB limit, so they are attached to the GitHub Releases of this repo.

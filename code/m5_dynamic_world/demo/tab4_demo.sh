@@ -12,7 +12,11 @@ until grep -q "search_route ready" "$OUT/m5_run.log" 2>/dev/null; do sleep 2; do
 sleep 5
 echo
 echo "############################################################"
+if [ -n "$CUSTOM" ]; then
+echo "  CUSTOM WORLD: $WORLD_LABEL (never seen before). Victims placed: $N_VICTIMS."
+else
 echo "  M5: new building, 3 walking people, 5 still victims."
+fi
 echo "  START THE RECORDING NOW (Win+Alt+R). Exploration starts in 15 s."
 echo "  Orange cylinders + arrows = people tracked live (speed shown)."
 echo "  Orange balls / blue line = the drone's own search route. Red pins = victims."
@@ -22,7 +26,7 @@ rm -f /tmp/m5_explore.log
 T_START=$(date +%s)
 ros2 launch drone_explore explore.launch.py 2>&1 | tee /tmp/m5_explore.log > /dev/null &
 until grep -q "Exploration stopped" /tmp/m5_explore.log 2>/dev/null; do
-  if [ $(( $(date +%s) - T_START )) -gt 300 ]; then echo "== exploration time limit (5 min) reached =="; break; fi
+  if [ $(( $(date +%s) - T_START )) -gt ${EXPLORE_CAP:-300} ]; then echo "== exploration time limit (${EXPLORE_CAP:-300} s) reached =="; break; fi
   echo "  exploring... $(( $(date +%s) - T_START )) s | victims: $(grep -c 'VICTIM .* FOUND' "$OUT/m5_run.log") | people tracks: $(grep -c 'DYNAMIC OBSTACLE #[0-9]* detected' "$OUT/m5_run.log")"
   sleep 20
 done
@@ -42,10 +46,10 @@ ros2 service call /map_3d/save std_srvs/srv/Trigger "{}" | grep -E "success|mess
 echo "== landing =="
 ros2 topic pub --once /drone/land std_msgs/msg/Empty "{}"
 sleep 10
-echo "== saving maps and results to media\\m5 =="
+echo "== saving maps and results to $(wslpath -w "$OUT") =="
 mkdir -p "$OUT"; cd ~/slam_drone/maps
-ros2 run nav2_map_server map_saver_cli -f m5_rescue_site --ros-args -p use_sim_time:=true \
-  -p save_map_timeout:=10.0 && cp m5_rescue_site.* "$OUT/"
+ros2 run nav2_map_server map_saver_cli -f ${MAP_NAME:-m5_rescue_site} --ros-args -p use_sim_time:=true \
+  -p save_map_timeout:=10.0 && cp ${MAP_NAME:-m5_rescue_site}.* "$OUT/"
 cp victims.csv search_route.txt search_route.png "$OUT/" 2>/dev/null && echo "victims.csv + search_route saved"
 P=$(ls -t map3d_*.ply 2>/dev/null | head -1); [ -n "$P" ] && cp "$P" "$OUT/" && echo "3D map $P saved"
 {
@@ -55,7 +59,7 @@ P=$(ls -t map3d_*.ply 2>/dev/null | head -1); [ -n "$P" ] && cp "$P" "$OUT/" && 
 } | tee "$OUT/m5_times.txt"
 echo
 echo "================= PEOPLE (moving) ================="
-echo "people tracks started: $(grep -c 'DYNAMIC OBSTACLE #[0-9]* detected' "$OUT/m5_run.log")  (3 people walk in the building)"
+echo "people tracks started: $(grep -c 'DYNAMIC OBSTACLE #[0-9]* detected' "$OUT/m5_run.log")  (${N_PEOPLE:-3} people walk in the building)"
 grep -h "PEOPLE FILTER" "$OUT/m5_run.log" | tail -1 | sed 's/.*PEOPLE/PEOPLE/'
 echo
 echo "================= SEARCH ROUTE ================="
@@ -63,7 +67,7 @@ grep -h -E "SEARCH ROUTE PLAN|SEARCH ROUTE DONE" "$OUT/m5_run.log" | sed 's/.*SE
 echo
 echo "================= VICTIMS FOUND ================="
 grep -h "VICTIM .* FOUND" "$OUT/m5_run.log" | sed 's/.*VICTIM/VICTIM/'
-echo "(5 victims are hidden in the building)"
+echo "(${N_VICTIMS:-5} victims are hidden in the building)"
 echo
-echo "=== M5 DONE. Stop the recording. Files: automotive\\media\\m5 ==="
+echo "=== DONE. Stop the recording. Files: $(wslpath -w "$OUT") ==="
 exec bash

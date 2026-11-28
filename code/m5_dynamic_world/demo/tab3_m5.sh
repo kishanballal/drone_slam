@@ -13,6 +13,6 @@ while true; do
   sleep 3
 done
 echo "== people start walking; tracker, 3D map, victim detector, route planner start =="
-ros2 launch drone_dynamic m5.launch.py 2>&1 | tee "$OUT/m5_run.log" | \
+ros2 launch drone_dynamic m5.launch.py $LAUNCH_ARGS 2>&1 | tee "$OUT/m5_run.log" | \
   grep --line-buffered -E "VICTIM|DYNAMIC OBSTACLE #[0-9]+ detected|PEOPLE FILTER|SEARCH ROUTE|STOP |waits|error|Error|ERROR"
 exec bash
