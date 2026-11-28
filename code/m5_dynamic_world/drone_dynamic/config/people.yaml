@@ -1,0 +1,29 @@
+# M5 walking people (M2c obstacle_mover). Order and spawn points must match
+# drone_dynamic/rescue_world.py PEOPLE (the launch file fills in names, axes, lengths, speeds
+# and spawn points from there, so normally only the values below need changing).
+obstacle_mover:
+  ros__parameters:
+    use_sim_time: true
+    axes: ['x', 'x', 'y']  # MUST be quoted ('y' alone is read as true). Same order as PEOPLE.
+    pause: 2.0             # s standing still at each end of the walk
+    start_delay: 0.0
+    stop_dist: 1.6         # a person waits while the drone is this close ahead (people step aside)
+
+# M2c tracker: anything in /scan that is not in the 2D map = a moving person.
+# M5 maps while people walk, so the map copy is refreshed every 2 s (M2c froze it once).
+dynamic_tracker:
+  ros__parameters:
+    use_sim_time: true
+    wall_margin: 0.5
+    confirm_hits: 4        # start cutting a person out of the 3D map sooner
+    timeout: 3.0
+    gate: 1.5
+    refreeze_period: 2.0
+    keep_radius: 0.45      # a tracked person who stops is NOT copied into the map copy
+
+cloud_people_filter:
+  ros__parameters:
+    use_sim_time: true
+    radius: 0.7            # m around each tracked person removed from the 3D cloud
+    max_age: 1.0
+    log_period: 15.0

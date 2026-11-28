@@ -1,0 +1,411 @@
+[INFO] [launch]: All log files can be found below /home/kisha/.ros/log/2026-11-28-19-02-02-489624-HpHyperXomen-9908
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [people_tracker-1]: process started with pid [9913]
+[INFO] [cloud_people_filter-2]: process started with pid [9914]
+[INFO] [height_map_node-3]: process started with pid [9915]
+[INFO] [victim_detector_node-4]: process started with pid [9916]
+[INFO] [search_route-5]: process started with pid [9917]
+[INFO] [create-6]: process started with pid [9918]
+[INFO] [create-7]: process started with pid [9919]
+[INFO] [create-8]: process started with pid [9920]
+[INFO] [parameter_bridge-9]: process started with pid [9921]
+[parameter_bridge-9] [INFO] [1795892522.664325116] [people_bridge]: Creating ROS->GZ Bridge: [/model/person_1/cmd_vel (geometry_msgs/msg/Twist) -> /model/person_1/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-9] [INFO] [1795892522.667311931] [people_bridge]: Creating ROS->GZ Bridge: [/model/person_2/cmd_vel (geometry_msgs/msg/Twist) -> /model/person_2/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-9] [INFO] [1795892522.668381665] [people_bridge]: Creating ROS->GZ Bridge: [/model/person_3/cmd_vel (geometry_msgs/msg/Twist) -> /model/person_3/cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[create-8] [INFO] [1795892522.839624474] [ros_gz_sim]: Entity creation successful.
+[create-6] [INFO] [1795892522.940500325] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-8]: process has finished cleanly [pid 9920]
+[create-7] [INFO] [1795892523.040797784] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-6]: process has finished cleanly [pid 9918]
+[victim_detector_node-4] [INFO] [1795892523.127799427] [victim_detector]: Victim detector running (waiting for /map_3d)
+[cloud_people_filter-2] [INFO] [1795892523.143550159] [cloud_people_filter]: people filter up: /lidar_3d/points -> /lidar_3d/points_static
+[INFO] [create-7]: process has finished cleanly [pid 9919]
+[people_tracker-1] [INFO] [1795892523.194680324] [dynamic_tracker]: dynamic_tracker up: waiting for /map and /scan
+[height_map_node-3] [INFO] [1795892523.288991280] [height_map_3d]: 3D map: listening on /lidar_3d/points_static, map frame 'map'
+[search_route-5] [INFO] [1795892523.470514937] [search_route]: search_route ready: recording the flight path, waiting for /search_route/start
+[height_map_node-3] [INFO] [1795892524.142313049] [height_map_3d]: 3D map: 0 voxels shown, 0 scans used, 0 TF misses, floor fix +0.00 m
+[people_tracker-1] [INFO] [1795892524.225812024] [dynamic_tracker]: map copy ready; refreshed every 2 s, tracked people kept out of it
+[height_map_node-3] [WARN] [1795892525.554664924] [height_map_3d]: TF map <- lidar_3d_link not available: Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [obstacle_mover-10]: process started with pid [10097]
+[obstacle_mover-10] [INFO] [1795892527.065109977] [obstacle_mover]: moving: person_1 8.0 m along x at 0.40 m/s, person_2 5.0 m along x at 0.30 m/s, person_3 3.4 m along y at 0.30 m/s
+[parameter_bridge-9] [INFO] [1795892527.960801522] [people_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[height_map_node-3] [INFO] [1795892535.107056302] [height_map_3d]: 3D map: 7960 voxels shown, 12 scans used, 2 TF misses, floor fix -0.29 m
+[victim_detector_node-4] [WARN] [1795892542.364370051] [victim_detector]: VICTIM 1 FOUND (lying) at x=1.23 y=4.31, 0.28 m from nearest true victim
+[height_map_node-3] [INFO] [1795892546.718734287] [height_map_3d]: 3D map: 14560 voxels shown, 23 scans used, 2 TF misses, floor fix -0.30 m
+[height_map_node-3] [INFO] [1795892557.851264407] [height_map_3d]: 3D map: 20741 voxels shown, 31 scans used, 2 TF misses, floor fix -0.23 m
+[obstacle_mover-10] [INFO] [1795892561.258652450] [obstacle_mover]: person_3 waits: drone close ahead
+[people_tracker-1] [WARN] [1795892562.763879061] [dynamic_tracker]: DYNAMIC OBSTACLE #1 detected at (6.0, 4.7)
+[cloud_people_filter-2] /home/kisha/slam_drone/build/drone_dynamic/drone_dynamic/filter_core.py:30: RuntimeWarning: invalid value encountered in matmul
+[cloud_people_filter-2]   along = v @ d
+[obstacle_mover-10] [INFO] [1795892563.757739254] [obstacle_mover]: person_3 walks on
+[people_tracker-1] [INFO] [1795892566.092081688] [dynamic_tracker]: DYNAMIC OBSTACLE #1 at (6.0, 4.7) moving 0.23 m/s
+[people_tracker-1] [INFO] [1795892566.202925779] [dynamic_tracker]: DYNAMIC OBSTACLE #1 out of sight
+[people_tracker-1] [WARN] [1795892567.440467550] [dynamic_tracker]: DYNAMIC OBSTACLE #2 detected at (5.9, 5.6)
+[height_map_node-3] [INFO] [1795892568.901406176] [height_map_3d]: 3D map: 26021 voxels shown, 42 scans used, 2 TF misses, floor fix -0.23 m
+[people_tracker-1] [INFO] [1795892570.745586008] [dynamic_tracker]: DYNAMIC OBSTACLE #2 at (6.0, 6.2) moving 0.36 m/s
+[victim_detector_node-4] [WARN] [1795892573.339185414] [victim_detector]: VICTIM 2 FOUND (sitting) at x=10.19 y=7.31, 0.11 m from nearest true victim
+[people_tracker-1] [INFO] [1795892574.511260076] [dynamic_tracker]: DYNAMIC OBSTACLE #2 at (6.1, 6.9) moving 0.14 m/s
+[people_tracker-1] [INFO] [1795892577.807424855] [dynamic_tracker]: DYNAMIC OBSTACLE #2 at (6.1, 6.9) moving 0.43 m/s
+[people_tracker-1] [INFO] [1795892579.115622546] [dynamic_tracker]: DYNAMIC OBSTACLE #2 out of sight
+[height_map_node-3] [INFO] [1795892580.454907046] [height_map_3d]: 3D map: 28380 voxels shown, 54 scans used, 2 TF misses, floor fix -0.25 m
+[height_map_node-3] [INFO] [1795892591.307810928] [height_map_3d]: 3D map: 29838 voxels shown, 67 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [WARN] [1795892591.614178237] [dynamic_tracker]: DYNAMIC OBSTACLE #3 detected at (-5.4, -0.6)
+[cloud_people_filter-2] [INFO] [1795892591.750376599] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 177797 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892594.810488561] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (-4.2, -0.5) moving 0.40 m/s
+[people_tracker-1] [INFO] [1795892598.028994781] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (-3.0, -0.6) moving 0.55 m/s
+[obstacle_mover-10] [INFO] [1795892598.856246090] [obstacle_mover]: person_1 waits: drone close ahead
+[people_tracker-1] [INFO] [1795892601.332290612] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (-2.7, -0.6) moving 0.22 m/s
+[height_map_node-3] [INFO] [1795892602.050962859] [height_map_3d]: 3D map: 31488 voxels shown, 80 scans used, 2 TF misses, floor fix -0.27 m
+[people_tracker-1] [INFO] [1795892604.710160557] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (-2.6, -0.7) moving 0.33 m/s
+[people_tracker-1] [INFO] [1795892608.616260873] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (-2.8, -0.6) moving 0.18 m/s
+[cloud_people_filter-2] [INFO] [1795892608.812914611] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 360408 points of people kept out of the 3D map so far
+[obstacle_mover-10] [INFO] [1795892610.426367892] [obstacle_mover]: person_1 walks on
+[people_tracker-1] [INFO] [1795892611.857817068] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (-2.7, -0.7) moving 0.40 m/s
+[people_tracker-1] [INFO] [1795892612.350280917] [dynamic_tracker]: DYNAMIC OBSTACLE #3 out of sight
+[height_map_node-3] [INFO] [1795892613.584454429] [height_map_3d]: 3D map: 33478 voxels shown, 94 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [WARN] [1795892623.741047294] [dynamic_tracker]: DYNAMIC OBSTACLE #4 detected at (-4.2, 0.9)
+[height_map_node-3] [INFO] [1795892624.319659480] [height_map_3d]: 3D map: 34769 voxels shown, 105 scans used, 2 TF misses, floor fix -0.26 m
+[cloud_people_filter-2] [INFO] [1795892625.022209285] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 430624 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892626.975979320] [dynamic_tracker]: DYNAMIC OBSTACLE #4 at (-4.4, 0.9) moving 0.17 m/s
+[people_tracker-1] [INFO] [1795892627.111812462] [dynamic_tracker]: DYNAMIC OBSTACLE #4 out of sight
+[height_map_node-3] [INFO] [1795892635.053187283] [height_map_3d]: 3D map: 36530 voxels shown, 120 scans used, 2 TF misses, floor fix -0.25 m
+[people_tracker-1] [WARN] [1795892641.281308927] [dynamic_tracker]: DYNAMIC OBSTACLE #5 detected at (-9.1, -0.5)
+[cloud_people_filter-2] [INFO] [1795892641.883073231] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 447951 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892644.531778096] [dynamic_tracker]: DYNAMIC OBSTACLE #5 at (-7.8, -0.6) moving 0.36 m/s
+[height_map_node-3] [INFO] [1795892646.420986001] [height_map_3d]: 3D map: 37145 voxels shown, 131 scans used, 2 TF misses, floor fix -0.23 m
+[people_tracker-1] [INFO] [1795892647.830744557] [dynamic_tracker]: DYNAMIC OBSTACLE #5 at (-6.5, -0.6) moving 0.54 m/s
+[obstacle_mover-10] [INFO] [1795892648.586559450] [obstacle_mover]: person_1 waits: drone close ahead
+[people_tracker-1] [INFO] [1795892651.114579276] [dynamic_tracker]: DYNAMIC OBSTACLE #5 at (-6.2, -0.7) moving 0.12 m/s
+[people_tracker-1] [INFO] [1795892654.387422960] [dynamic_tracker]: DYNAMIC OBSTACLE #5 at (-6.3, -0.8) moving 0.01 m/s
+[height_map_node-3] [INFO] [1795892657.243049949] [height_map_3d]: 3D map: 39228 voxels shown, 142 scans used, 2 TF misses, floor fix -0.22 m
+[people_tracker-1] [INFO] [1795892657.653396636] [dynamic_tracker]: DYNAMIC OBSTACLE #5 at (-6.3, -0.8) moving 0.08 m/s
+[cloud_people_filter-2] [INFO] [1795892658.137088525] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 647137 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892658.444973018] [dynamic_tracker]: DYNAMIC OBSTACLE #5 out of sight
+[obstacle_mover-10] [INFO] [1795892658.647857535] [obstacle_mover]: person_1 walks on
+[people_tracker-1] [WARN] [1795892660.195580435] [dynamic_tracker]: DYNAMIC OBSTACLE #6 detected at (-5.7, -0.7)
+[people_tracker-1] [INFO] [1795892663.499674479] [dynamic_tracker]: DYNAMIC OBSTACLE #6 at (-5.4, -0.8) moving 1.83 m/s
+[people_tracker-1] [INFO] [1795892665.074771857] [dynamic_tracker]: DYNAMIC OBSTACLE #6 out of sight
+[height_map_node-3] [INFO] [1795892668.076255031] [height_map_3d]: 3D map: 46859 voxels shown, 155 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [WARN] [1795892673.524071360] [dynamic_tracker]: DYNAMIC OBSTACLE #7 detected at (-3.4, -0.6)
+[cloud_people_filter-2] [INFO] [1795892675.204693312] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 746884 points of people kept out of the 3D map so far
+[obstacle_mover-10] [INFO] [1795892676.426101434] [obstacle_mover]: person_1 waits: drone close ahead
+[people_tracker-1] [INFO] [1795892676.789096840] [dynamic_tracker]: DYNAMIC OBSTACLE #7 at (-4.5, -0.7) moving 0.22 m/s
+[height_map_node-3] [INFO] [1795892679.374186519] [height_map_3d]: 3D map: 51180 voxels shown, 169 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [INFO] [1795892679.970385366] [dynamic_tracker]: DYNAMIC OBSTACLE #7 at (-4.5, -0.6) moving 0.41 m/s
+[obstacle_mover-10] [INFO] [1795892681.272674359] [obstacle_mover]: person_1 walks on
+[people_tracker-1] [INFO] [1795892682.250685531] [dynamic_tracker]: DYNAMIC OBSTACLE #7 out of sight
+[people_tracker-1] [WARN] [1795892683.334504909] [dynamic_tracker]: DYNAMIC OBSTACLE #8 detected at (-5.3, -0.7)
+[people_tracker-1] [INFO] [1795892686.556554909] [dynamic_tracker]: DYNAMIC OBSTACLE #8 at (-5.7, -0.6) moving 0.44 m/s
+[people_tracker-1] [INFO] [1795892687.710905880] [dynamic_tracker]: DYNAMIC OBSTACLE #8 out of sight
+[height_map_node-3] [INFO] [1795892690.007900481] [height_map_3d]: 3D map: 53285 voxels shown, 181 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [WARN] [1795892691.785910216] [dynamic_tracker]: DYNAMIC OBSTACLE #9 detected at (-8.1, -0.5)
+[cloud_people_filter-2] [INFO] [1795892691.809067038] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 909931 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892695.040124886] [dynamic_tracker]: DYNAMIC OBSTACLE #9 at (-9.5, -0.7) moving 0.32 m/s
+[people_tracker-1] [INFO] [1795892698.246813299] [dynamic_tracker]: DYNAMIC OBSTACLE #9 at (-10.5, -0.5) moving 0.21 m/s
+[height_map_node-3] [INFO] [1795892700.658746299] [height_map_3d]: 3D map: 58669 voxels shown, 193 scans used, 2 TF misses, floor fix -0.23 m
+[people_tracker-1] [INFO] [1795892701.475153202] [dynamic_tracker]: DYNAMIC OBSTACLE #9 at (-10.6, -0.5) moving 1.20 m/s
+[people_tracker-1] [INFO] [1795892702.616822346] [dynamic_tracker]: DYNAMIC OBSTACLE #9 out of sight
+[victim_detector_node-4] [WARN] [1795892707.548745227] [victim_detector]: VICTIM 3 FOUND (sitting) at x=-8.59 y=4.50, 0.09 m from nearest true victim
+[height_map_node-3] [INFO] [1795892711.791706220] [height_map_3d]: 3D map: 59163 voxels shown, 204 scans used, 2 TF misses, floor fix -0.24 m
+[height_map_node-3] [INFO] [1795892722.655339669] [height_map_3d]: 3D map: 59283 voxels shown, 216 scans used, 2 TF misses, floor fix -0.24 m
+[height_map_node-3] [INFO] [1795892733.270550421] [height_map_3d]: 3D map: 59741 voxels shown, 226 scans used, 2 TF misses, floor fix -0.25 m
+[people_tracker-1] [WARN] [1795892741.787986506] [dynamic_tracker]: DYNAMIC OBSTACLE #10 detected at (4.3, -5.8)
+[cloud_people_filter-2] [INFO] [1795892741.984415797] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 1048870 points of people kept out of the 3D map so far
+[height_map_node-3] [INFO] [1795892744.404810446] [height_map_3d]: 3D map: 64267 voxels shown, 239 scans used, 2 TF misses, floor fix -0.27 m
+[people_tracker-1] [INFO] [1795892744.988328248] [dynamic_tracker]: DYNAMIC OBSTACLE #10 at (4.9, -5.6) moving 0.18 m/s
+[people_tracker-1] [INFO] [1795892748.176923767] [dynamic_tracker]: DYNAMIC OBSTACLE #10 at (5.8, -5.7) moving 0.37 m/s
+[victim_detector_node-4] [WARN] [1795892748.699548487] [victim_detector]: VICTIM 4 FOUND (lying) at x=8.42 y=-4.40, 0.18 m from nearest true victim
+[people_tracker-1] [INFO] [1795892751.348137741] [dynamic_tracker]: DYNAMIC OBSTACLE #10 at (6.2, -5.7) moving 0.18 m/s
+[people_tracker-1] [INFO] [1795892754.520928281] [dynamic_tracker]: DYNAMIC OBSTACLE #10 at (6.6, -5.7) moving 0.41 m/s
+[height_map_node-3] [INFO] [1795892754.993166131] [height_map_3d]: 3D map: 74220 voxels shown, 255 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [INFO] [1795892757.711412070] [dynamic_tracker]: DYNAMIC OBSTACLE #10 at (6.5, -5.7) moving 0.12 m/s
+[cloud_people_filter-2] [INFO] [1795892758.166489425] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 1328569 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892759.443450646] [dynamic_tracker]: DYNAMIC OBSTACLE #10 out of sight
+[people_tracker-1] [WARN] [1795892762.931490008] [dynamic_tracker]: DYNAMIC OBSTACLE #11 detected at (4.1, -5.7)
+[height_map_node-3] [INFO] [1795892765.518525652] [height_map_3d]: 3D map: 78778 voxels shown, 268 scans used, 2 TF misses, floor fix -0.23 m
+[people_tracker-1] [INFO] [1795892766.128795025] [dynamic_tracker]: DYNAMIC OBSTACLE #11 at (3.7, -5.8) moving 0.72 m/s
+[people_tracker-1] [WARN] [1795892767.067190680] [dynamic_tracker]: DYNAMIC OBSTACLE #12 detected at (-3.2, -0.6)
+[people_tracker-1] [INFO] [1795892768.505813348] [dynamic_tracker]: DYNAMIC OBSTACLE #11 out of sight
+[people_tracker-1] [INFO] [1795892770.274853319] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-2.5, -0.6) moving 0.05 m/s
+[people_tracker-1] [INFO] [1795892774.046226084] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-3.3, -0.6) moving 0.37 m/s
+[cloud_people_filter-2] [INFO] [1795892774.604254725] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 1465100 points of people kept out of the 3D map so far
+[height_map_node-3] [INFO] [1795892776.609974815] [height_map_3d]: 3D map: 79491 voxels shown, 282 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [INFO] [1795892777.235028017] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-4.4, -0.6) moving 0.27 m/s
+[people_tracker-1] [INFO] [1795892780.404504781] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-5.6, -0.7) moving 0.46 m/s
+[people_tracker-1] [INFO] [1795892783.574231157] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-6.9, -0.4) moving 0.32 m/s
+[people_tracker-1] [INFO] [1795892786.743268305] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-8.1, -0.4) moving 0.55 m/s
+[height_map_node-3] [INFO] [1795892787.139982986] [height_map_3d]: 3D map: 79770 voxels shown, 294 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [INFO] [1795892789.910018927] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-9.2, -0.6) moving 0.45 m/s
+[cloud_people_filter-2] [INFO] [1795892790.515211249] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 1612446 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892793.115491100] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-10.4, -0.6) moving 0.19 m/s
+[people_tracker-1] [INFO] [1795892796.256014374] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-10.0, -0.6) moving 0.31 m/s
+[height_map_node-3] [INFO] [1795892797.665966269] [height_map_3d]: 3D map: 79840 voxels shown, 308 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [INFO] [1795892799.455973024] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-8.8, -0.6) moving 0.45 m/s
+[people_tracker-1] [INFO] [1795892802.649237091] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-7.7, -0.6) moving 0.60 m/s
+[obstacle_mover-10] [INFO] [1795892803.283086214] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892803.611884919] [obstacle_mover]: person_1 walks on
+[obstacle_mover-10] [INFO] [1795892804.291757330] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892804.344014962] [obstacle_mover]: person_1 walks on
+[obstacle_mover-10] [INFO] [1795892804.391902577] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892804.449729863] [obstacle_mover]: person_1 walks on
+[obstacle_mover-10] [INFO] [1795892804.548473638] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892804.711614635] [obstacle_mover]: person_1 walks on
+[people_tracker-1] [INFO] [1795892806.604017767] [dynamic_tracker]: DYNAMIC OBSTACLE #12 at (-7.5, -0.7) moving 0.47 m/s
+[cloud_people_filter-2] [INFO] [1795892807.563386995] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 1809439 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892807.614476061] [dynamic_tracker]: DYNAMIC OBSTACLE #12 out of sight
+[height_map_node-3] [INFO] [1795892809.066861533] [height_map_3d]: 3D map: 81828 voxels shown, 323 scans used, 2 TF misses, floor fix -0.22 m
+[people_tracker-1] [WARN] [1795892809.322636990] [dynamic_tracker]: DYNAMIC OBSTACLE #14 detected at (-5.6, -0.7)
+[people_tracker-1] [INFO] [1795892812.574552651] [dynamic_tracker]: DYNAMIC OBSTACLE #14 at (-5.6, -0.7) moving 0.21 m/s
+[people_tracker-1] [INFO] [1795892812.744375090] [dynamic_tracker]: DYNAMIC OBSTACLE #14 out of sight
+[height_map_node-3] [INFO] [1795892819.737006572] [height_map_3d]: 3D map: 86203 voxels shown, 335 scans used, 2 TF misses, floor fix -0.23 m
+[height_map_node-3] [INFO] [1795892830.501277924] [height_map_3d]: 3D map: 88915 voxels shown, 347 scans used, 2 TF misses, floor fix -0.23 m
+[victim_detector_node-4] [WARN] [1795892830.514416735] [victim_detector]: VICTIM 5 FOUND (lying) at x=-10.13 y=-6.57, 0.45 m from nearest true victim
+[people_tracker-1] [WARN] [1795892831.078834190] [dynamic_tracker]: DYNAMIC OBSTACLE #15 detected at (-6.8, -0.7)
+[cloud_people_filter-2] [INFO] [1795892831.129888634] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 1846963 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892834.336092791] [dynamic_tracker]: DYNAMIC OBSTACLE #15 at (-6.9, -0.8) moving 0.48 m/s
+[people_tracker-1] [INFO] [1795892835.284380141] [dynamic_tracker]: DYNAMIC OBSTACLE #15 out of sight
+[search_route-5] [INFO] [1795892840.477807914] [search_route]: SEARCH ROUTE PLAN: map split into 6 areas, 80% of the floor already seen while exploring, 7 stops cover 97% of the rest, route 71.9 m (planned in 4.9 s)
+[search_route-5] [INFO] [1795892840.478389706] [search_route]:   stop 1: (-9.2, -5.7) in area 1
+[search_route-5] [INFO] [1795892840.478709929] [search_route]:   stop 2: (-8.0, 4.7) in area 5
+[search_route-5] [INFO] [1795892840.479105690] [search_route]:   stop 3: (-3.2, 4.7) in area 6
+[search_route-5] [INFO] [1795892840.479568170] [search_route]:   stop 4: (9.6, 3.9) in area 4
+[search_route-5] [INFO] [1795892840.479913737] [search_route]:   stop 5: (8.0, 1.1) in area 3
+[search_route-5] [INFO] [1795892840.480598731] [search_route]:   stop 6: (8.0, -5.3) in area 2
+[search_route-5] [INFO] [1795892840.481097109] [search_route]:   stop 7: (5.2, -6.9) in area 2
+[search_route-5] [INFO] [1795892840.501479673] [search_route]: == stop 1/7 (area 1): (-9.2, -5.7) ==
+[height_map_node-3] [INFO] [1795892841.803730765] [height_map_3d]: 3D map: 90409 voxels shown, 360 scans used, 2 TF misses, floor fix -0.25 m
+[search_route-5] [INFO] [1795892847.256646465] [search_route]: STOP stop 1/7 (area 1): SUCCEEDED
+[search_route-5] [INFO] [1795892850.141764886] [search_route]: == stop 2/7 (area 5): (-8.0, 4.7) ==
+[height_map_node-3] [INFO] [1795892852.280177646] [height_map_3d]: 3D map: 91804 voxels shown, 374 scans used, 2 TF misses, floor fix -0.22 m
+[people_tracker-1] [WARN] [1795892857.886522209] [dynamic_tracker]: DYNAMIC OBSTACLE #16 detected at (-5.6, -0.7)
+[cloud_people_filter-2] [INFO] [1795892858.388402870] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 1884921 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892861.078996827] [dynamic_tracker]: DYNAMIC OBSTACLE #16 at (-4.5, -0.6) moving 0.31 m/s
+[height_map_node-3] [INFO] [1795892862.769873082] [height_map_3d]: 3D map: 93637 voxels shown, 389 scans used, 2 TF misses, floor fix -0.22 m
+[people_tracker-1] [INFO] [1795892864.206247387] [dynamic_tracker]: DYNAMIC OBSTACLE #16 at (-4.0, -0.6) moving 0.87 m/s
+[people_tracker-1] [INFO] [1795892865.432818103] [dynamic_tracker]: DYNAMIC OBSTACLE #16 out of sight
+[people_tracker-1] [WARN] [1795892866.612589733] [dynamic_tracker]: DYNAMIC OBSTACLE #17 detected at (-2.9, -0.7)
+[people_tracker-1] [INFO] [1795892870.362129717] [dynamic_tracker]: DYNAMIC OBSTACLE #17 at (-3.8, -0.7) moving 0.74 m/s
+[obstacle_mover-10] [INFO] [1795892872.197687501] [obstacle_mover]: person_1 waits: drone close ahead
+[people_tracker-1] [WARN] [1795892872.430116621] [dynamic_tracker]: DYNAMIC OBSTACLE #18 detected at (1.5, 0.8)
+[people_tracker-1] [INFO] [1795892873.554533127] [dynamic_tracker]: DYNAMIC OBSTACLE #17 at (-4.5, -0.6) moving 0.08 m/s
+[height_map_node-3] [INFO] [1795892873.828518251] [height_map_3d]: 3D map: 95463 voxels shown, 404 scans used, 2 TF misses, floor fix -0.24 m
+[cloud_people_filter-2] [INFO] [1795892874.745008458] [cloud_people_filter]: PEOPLE FILTER: 2 people in view now (max 2), 2122827 points of people kept out of the 3D map so far
+[obstacle_mover-10] [INFO] [1795892875.045080768] [obstacle_mover]: person_1 walks on
+[obstacle_mover-10] [INFO] [1795892875.109106482] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892875.156765218] [obstacle_mover]: person_1 walks on
+[obstacle_mover-10] [INFO] [1795892875.216968794] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892875.265674196] [obstacle_mover]: person_1 walks on
+[obstacle_mover-10] [INFO] [1795892875.377394696] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892875.440049956] [obstacle_mover]: person_1 walks on
+[obstacle_mover-10] [INFO] [1795892875.487817229] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892875.541216568] [obstacle_mover]: person_1 walks on
+[people_tracker-1] [INFO] [1795892875.610023398] [dynamic_tracker]: DYNAMIC OBSTACLE #18 at (1.8, 0.9) moving 1.35 m/s
+[people_tracker-1] [INFO] [1795892875.709892605] [dynamic_tracker]: DYNAMIC OBSTACLE #18 out of sight
+[obstacle_mover-10] [INFO] [1795892875.788012939] [obstacle_mover]: person_1 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795892875.840058623] [obstacle_mover]: person_1 walks on
+[people_tracker-1] [INFO] [1795892876.715825255] [dynamic_tracker]: DYNAMIC OBSTACLE #17 at (-4.4, -0.6) moving 0.64 m/s
+[people_tracker-1] [INFO] [1795892877.767283660] [dynamic_tracker]: DYNAMIC OBSTACLE #17 out of sight
+[height_map_node-3] [INFO] [1795892884.331212298] [height_map_3d]: 3D map: 96796 voxels shown, 419 scans used, 2 TF misses, floor fix -0.28 m
+[search_route-5] [INFO] [1795892891.768458997] [search_route]: STOP stop 2/7 (area 5): SUCCEEDED
+[search_route-5] [INFO] [1795892894.773060761] [search_route]: == stop 3/7 (area 6): (-3.2, 4.7) ==
+[height_map_node-3] [INFO] [1795892894.803714884] [height_map_3d]: 3D map: 102952 voxels shown, 432 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [WARN] [1795892896.812412953] [dynamic_tracker]: DYNAMIC OBSTACLE #19 detected at (-9.4, -0.7)
+[cloud_people_filter-2] [INFO] [1795892896.883177630] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 2161421 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892900.066862323] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-8.4, -0.7) moving 0.19 m/s
+[people_tracker-1] [INFO] [1795892903.836377565] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-7.3, -0.4) moving 0.22 m/s
+[height_map_node-3] [INFO] [1795892906.041557126] [height_map_3d]: 3D map: 105931 voxels shown, 446 scans used, 2 TF misses, floor fix -0.25 m
+[people_tracker-1] [INFO] [1795892906.951535777] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-6.1, -0.6) moving 0.34 m/s
+[people_tracker-1] [INFO] [1795892910.108971437] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-5.0, -0.6) moving 0.23 m/s
+[people_tracker-1] [INFO] [1795892913.235415957] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-3.9, -0.6) moving 0.48 m/s
+[cloud_people_filter-2] [INFO] [1795892913.327021046] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 2369112 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892916.385178485] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-2.8, -0.6) moving 0.09 m/s
+[height_map_node-3] [INFO] [1795892916.471789295] [height_map_3d]: 3D map: 106423 voxels shown, 462 scans used, 2 TF misses, floor fix -0.23 m
+[people_tracker-1] [INFO] [1795892919.565875372] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-3.3, -0.6) moving 0.45 m/s
+[obstacle_mover-10] [INFO] [1795892919.644241902] [obstacle_mover]: person_1 waits: drone close ahead
+[people_tracker-1] [INFO] [1795892922.717577043] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-3.4, -0.6) moving 0.25 m/s
+[obstacle_mover-10] [INFO] [1795892922.811626966] [obstacle_mover]: person_1 walks on
+[people_tracker-1] [INFO] [1795892925.892382902] [dynamic_tracker]: DYNAMIC OBSTACLE #19 at (-3.6, -0.8) moving 0.54 m/s
+[height_map_node-3] [INFO] [1795892926.883329908] [height_map_3d]: 3D map: 106487 voxels shown, 478 scans used, 2 TF misses, floor fix -0.25 m
+[people_tracker-1] [INFO] [1795892927.300963892] [dynamic_tracker]: DYNAMIC OBSTACLE #19 out of sight
+[people_tracker-1] [WARN] [1795892929.997752911] [dynamic_tracker]: DYNAMIC OBSTACLE #20 detected at (-5.9, -0.5)
+[cloud_people_filter-2] [INFO] [1795892930.086503410] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 2560923 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892933.328695576] [dynamic_tracker]: DYNAMIC OBSTACLE #20 at (-6.8, -0.7) moving 1.65 m/s
+[people_tracker-1] [INFO] [1795892936.406979769] [dynamic_tracker]: DYNAMIC OBSTACLE #20 out of sight
+[height_map_node-3] [INFO] [1795892938.111477500] [height_map_3d]: 3D map: 106964 voxels shown, 490 scans used, 2 TF misses, floor fix -0.23 m
+[search_route-5] [INFO] [1795892943.951326719] [search_route]: STOP stop 3/7 (area 6): SUCCEEDED
+[search_route-5] [INFO] [1795892946.478509538] [search_route]: == stop 4/7 (area 4): (9.6, 3.9) ==
+[height_map_node-3] [INFO] [1795892948.567821853] [height_map_3d]: 3D map: 107862 voxels shown, 503 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [WARN] [1795892953.203926602] [dynamic_tracker]: DYNAMIC OBSTACLE #21 detected at (6.0, 6.3)
+[cloud_people_filter-2] [INFO] [1795892953.289683435] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 2626114 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892956.347047503] [dynamic_tracker]: DYNAMIC OBSTACLE #21 at (5.9, 5.5) moving 0.45 m/s
+[height_map_node-3] [INFO] [1795892958.992727510] [height_map_3d]: 3D map: 109485 voxels shown, 519 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [INFO] [1795892959.484107284] [dynamic_tracker]: DYNAMIC OBSTACLE #21 at (6.0, 5.1) moving 0.25 m/s
+[people_tracker-1] [INFO] [1795892961.796445672] [dynamic_tracker]: DYNAMIC OBSTACLE #21 out of sight
+[people_tracker-1] [WARN] [1795892964.063402828] [dynamic_tracker]: DYNAMIC OBSTACLE #22 detected at (6.0, 3.8)
+[people_tracker-1] [WARN] [1795892965.620447912] [dynamic_tracker]: DYNAMIC OBSTACLE #23 detected at (-2.5, -0.5)
+[people_tracker-1] [INFO] [1795892967.188103018] [dynamic_tracker]: DYNAMIC OBSTACLE #22 at (5.9, 3.8) moving 0.09 m/s
+[people_tracker-1] [INFO] [1795892969.235099039] [dynamic_tracker]: DYNAMIC OBSTACLE #23 at (-2.5, -0.5) moving 0.32 m/s
+[people_tracker-1] [INFO] [1795892969.431961819] [dynamic_tracker]: DYNAMIC OBSTACLE #23 out of sight
+[cloud_people_filter-2] [INFO] [1795892969.587715687] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 2806143 points of people kept out of the 3D map so far
+[height_map_node-3] [INFO] [1795892969.890991427] [height_map_3d]: 3D map: 109851 voxels shown, 533 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [INFO] [1795892970.155872893] [dynamic_tracker]: DYNAMIC OBSTACLE #22 out of sight
+[people_tracker-1] [WARN] [1795892970.723547029] [dynamic_tracker]: DYNAMIC OBSTACLE #24 detected at (6.0, 5.1)
+[obstacle_mover-10] [INFO] [1795892970.987278353] [obstacle_mover]: person_3 waits: drone close ahead
+[people_tracker-1] [INFO] [1795892973.899144377] [dynamic_tracker]: DYNAMIC OBSTACLE #24 at (6.0, 5.2) moving 0.05 m/s
+[people_tracker-1] [INFO] [1795892977.044687609] [dynamic_tracker]: DYNAMIC OBSTACLE #24 at (6.1, 5.1) moving 0.06 m/s
+[people_tracker-1] [INFO] [1795892980.160538968] [dynamic_tracker]: DYNAMIC OBSTACLE #24 at (6.2, 5.1) moving 0.05 m/s
+[height_map_node-3] [INFO] [1795892980.328736743] [height_map_3d]: 3D map: 114546 voxels shown, 547 scans used, 2 TF misses, floor fix -0.27 m
+[obstacle_mover-10] [INFO] [1795892981.287499542] [obstacle_mover]: person_3 walks on
+[people_tracker-1] [INFO] [1795892983.493775717] [dynamic_tracker]: DYNAMIC OBSTACLE #24 at (6.2, 5.0) moving 0.34 m/s
+[people_tracker-1] [INFO] [1795892984.268088973] [dynamic_tracker]: DYNAMIC OBSTACLE #24 out of sight
+[search_route-5] [INFO] [1795892986.395974314] [search_route]: STOP stop 4/7 (area 4): SUCCEEDED
+[search_route-5] [INFO] [1795892989.431516681] [search_route]: == stop 5/7 (area 3): (8.0, 1.1) ==
+[height_map_node-3] [INFO] [1795892991.014621573] [height_map_3d]: 3D map: 116653 voxels shown, 561 scans used, 2 TF misses, floor fix -0.20 m
+[people_tracker-1] [WARN] [1795892991.325068905] [dynamic_tracker]: DYNAMIC OBSTACLE #25 detected at (5.9, 6.4)
+[cloud_people_filter-2] [INFO] [1795892991.461608233] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 3029602 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795892994.463249663] [dynamic_tracker]: DYNAMIC OBSTACLE #25 at (6.4, 5.8) moving 0.23 m/s
+[people_tracker-1] [INFO] [1795892997.618643546] [dynamic_tracker]: DYNAMIC OBSTACLE #25 at (6.3, 5.8) moving 1.12 m/s
+[people_tracker-1] [INFO] [1795892997.793178802] [dynamic_tracker]: DYNAMIC OBSTACLE #25 out of sight
+[search_route-5] [INFO] [1795893000.485685454] [search_route]: STOP stop 5/7 (area 3): SUCCEEDED
+[people_tracker-1] [WARN] [1795893001.944579759] [dynamic_tracker]: DYNAMIC OBSTACLE #26 detected at (5.1, -5.7)
+[height_map_node-3] [INFO] [1795893002.252135690] [height_map_3d]: 3D map: 120059 voxels shown, 575 scans used, 2 TF misses, floor fix -0.24 m
+[search_route-5] [INFO] [1795893003.275297197] [search_route]: == stop 6/7 (area 2): (8.0, -5.3) ==
+[people_tracker-1] [WARN] [1795893004.423248176] [dynamic_tracker]: DYNAMIC OBSTACLE #27 detected at (6.0, 3.4)
+[people_tracker-1] [INFO] [1795893005.074250026] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (4.2, -5.7) moving 0.25 m/s
+[people_tracker-1] [INFO] [1795893007.573059832] [dynamic_tracker]: DYNAMIC OBSTACLE #27 at (6.1, 3.9) moving 0.33 m/s
+[people_tracker-1] [INFO] [1795893008.285423290] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (3.5, -5.9) moving 0.76 m/s
+[cloud_people_filter-2] [INFO] [1795893008.373970381] [cloud_people_filter]: PEOPLE FILTER: 2 people in view now (max 2), 3208010 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795893010.057348569] [dynamic_tracker]: DYNAMIC OBSTACLE #27 out of sight
+[people_tracker-1] [INFO] [1795893011.574060163] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (2.2, -5.7) moving 0.30 m/s
+[height_map_node-3] [INFO] [1795893012.884364008] [height_map_3d]: 3D map: 121538 voxels shown, 587 scans used, 2 TF misses, floor fix -0.25 m
+[people_tracker-1] [INFO] [1795893014.806997343] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (2.0, -5.6) moving 0.06 m/s
+[people_tracker-1] [INFO] [1795893018.086637939] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (2.8, -5.7) moving 1.61 m/s
+[people_tracker-1] [INFO] [1795893021.320153785] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (3.6, -5.7) moving 0.29 m/s
+[height_map_node-3] [INFO] [1795893023.595800471] [height_map_3d]: 3D map: 124088 voxels shown, 601 scans used, 2 TF misses, floor fix -0.22 m
+[people_tracker-1] [INFO] [1795893024.496421511] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (4.6, -5.8) moving 0.27 m/s
+[cloud_people_filter-2] [INFO] [1795893024.654218041] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 3418372 points of people kept out of the 3D map so far
+[search_route-5] [INFO] [1795893024.937471395] [search_route]: STOP stop 6/7 (area 2): SUCCEEDED
+[people_tracker-1] [INFO] [1795893027.627363863] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (5.6, -5.8) moving 0.31 m/s
+[search_route-5] [INFO] [1795893027.711153270] [search_route]: == stop 7/7 (area 2): (5.2, -6.9) ==
+[obstacle_mover-10] [INFO] [1795893030.047165286] [obstacle_mover]: person_2 waits: drone close ahead
+[people_tracker-1] [INFO] [1795893030.795506077] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (6.1, -5.8) moving 0.16 m/s
+[people_tracker-1] [INFO] [1795893034.615437708] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (6.1, -5.9) moving 0.03 m/s
+[height_map_node-3] [INFO] [1795893034.648931116] [height_map_3d]: 3D map: 127329 voxels shown, 617 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [INFO] [1795893037.760524406] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (6.1, -6.0) moving 1.11 m/s
+[obstacle_mover-10] [INFO] [1795893038.060424532] [obstacle_mover]: person_2 walks on
+[search_route-5] [INFO] [1795893039.370960221] [search_route]: STOP stop 7/7 (area 2): SUCCEEDED
+[people_tracker-1] [INFO] [1795893040.945421763] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (6.5, -5.7) moving 0.49 m/s
+[cloud_people_filter-2] [INFO] [1795893041.105754432] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 3712079 points of people kept out of the 3D map so far
+[search_route-5] [INFO] [1795893041.939854294] [search_route]: == home: (-0.0, 0.1) ==
+[obstacle_mover-10] [INFO] [1795893044.008810164] [obstacle_mover]: person_2 waits: drone close ahead
+[people_tracker-1] [INFO] [1795893044.138452609] [dynamic_tracker]: DYNAMIC OBSTACLE #26 at (6.7, -5.8) moving 0.17 m/s
+[obstacle_mover-10] [INFO] [1795893044.606648896] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893044.664117451] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893044.820624721] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893044.884677919] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893044.931722095] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893044.992476862] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893045.148084096] [obstacle_mover]: person_2 walks on
+[height_map_node-3] [INFO] [1795893045.170918745] [height_map_3d]: 3D map: 130184 voxels shown, 634 scans used, 2 TF misses, floor fix -0.26 m
+[obstacle_mover-10] [INFO] [1795893045.711609775] [obstacle_mover]: person_2 waits: drone close ahead
+[people_tracker-1] [INFO] [1795893046.198281582] [dynamic_tracker]: DYNAMIC OBSTACLE #26 out of sight
+[obstacle_mover-10] [INFO] [1795893046.764106758] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893046.925363746] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893049.298503854] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893049.362088429] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893049.475009036] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893049.522495002] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893049.587714096] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893049.635010051] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893049.697872535] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893049.744769875] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893049.807732945] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893049.855260173] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893049.967786223] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893050.132311790] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893050.180334541] [obstacle_mover]: person_2 walks on
+[obstacle_mover-10] [INFO] [1795893050.341045407] [obstacle_mover]: person_2 waits: drone close ahead
+[obstacle_mover-10] [INFO] [1795893050.388016793] [obstacle_mover]: person_2 walks on
+[height_map_node-3] [INFO] [1795893055.955121323] [height_map_3d]: 3D map: 131278 voxels shown, 646 scans used, 2 TF misses, floor fix -0.22 m
+[people_tracker-1] [WARN] [1795893060.601407622] [dynamic_tracker]: DYNAMIC OBSTACLE #29 detected at (3.2, -5.5)
+[cloud_people_filter-2] [INFO] [1795893060.664393952] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 3794005 points of people kept out of the 3D map so far
+[people_tracker-1] [WARN] [1795893062.605967533] [dynamic_tracker]: DYNAMIC OBSTACLE #30 detected at (-2.4, -0.4)
+[people_tracker-1] [INFO] [1795893063.941316772] [dynamic_tracker]: DYNAMIC OBSTACLE #29 at (2.8, -5.8) moving 1.24 m/s
+[people_tracker-1] [INFO] [1795893065.901927130] [dynamic_tracker]: DYNAMIC OBSTACLE #30 at (-3.4, -0.6) moving 0.54 m/s
+[people_tracker-1] [INFO] [1795893066.233177229] [dynamic_tracker]: DYNAMIC OBSTACLE #29 out of sight
+[height_map_node-3] [INFO] [1795893067.342226828] [height_map_3d]: 3D map: 131835 voxels shown, 662 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [INFO] [1795893069.636229556] [dynamic_tracker]: DYNAMIC OBSTACLE #30 at (-4.6, -0.5) moving 0.47 m/s
+[people_tracker-1] [INFO] [1795893072.776783086] [dynamic_tracker]: DYNAMIC OBSTACLE #30 at (-6.0, -0.7) moving 0.99 m/s
+[people_tracker-1] [INFO] [1795893075.900862567] [dynamic_tracker]: DYNAMIC OBSTACLE #30 at (-7.0, -0.6) moving 0.36 m/s
+[search_route-5] [INFO] [1795893077.487600321] [search_route]: STOP home: SUCCEEDED
+[cloud_people_filter-2] [INFO] [1795893077.550242573] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 3987878 points of people kept out of the 3D map so far
+[height_map_node-3] [INFO] [1795893077.742933417] [height_map_3d]: 3D map: 132127 voxels shown, 678 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [INFO] [1795893079.005802688] [dynamic_tracker]: DYNAMIC OBSTACLE #30 at (-8.0, -0.6) moving 0.44 m/s
+[search_route-5] [INFO] [1795893080.290287604] [search_route]: SEARCH ROUTE DONE: 7/7 stops reached, home reached, flew 72.1 m in 240 s
+[people_tracker-1] [INFO] [1795893081.382432637] [dynamic_tracker]: DYNAMIC OBSTACLE #30 out of sight
+[height_map_node-3] [INFO] [1795893088.171029586] [height_map_3d]: 3D map: 132148 voxels shown, 692 scans used, 2 TF misses, floor fix -0.22 m
+[height_map_node-3] [INFO] [1795893089.909986098] [height_map_3d]: saved 208741 points to /home/kisha/slam_drone/maps/map3d_20261128_191129.ply
+[people_tracker-1] [WARN] [1795893093.694278915] [dynamic_tracker]: DYNAMIC OBSTACLE #31 detected at (-7.9, -0.6)
+[cloud_people_filter-2] [INFO] [1795893093.893019993] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 2), 4040711 points of people kept out of the 3D map so far
+[people_tracker-1] [WARN] [1795893095.057403490] [dynamic_tracker]: DYNAMIC OBSTACLE #32 detected at (-1.5, 6.5)
+[people_tracker-1] [INFO] [1795893096.843054404] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-6.8, -0.6) moving 0.44 m/s
+[people_tracker-1] [INFO] [1795893098.185809979] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[height_map_node-3] [INFO] [1795893098.755382899] [height_map_3d]: 3D map: 132151 voxels shown, 706 scans used, 2 TF misses, floor fix -0.21 m
+[people_tracker-1] [INFO] [1795893100.580792781] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-5.6, -0.6) moving 0.40 m/s
+[people_tracker-1] [INFO] [1795893101.913421261] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893103.752791762] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-4.4, -0.6) moving 0.43 m/s
+[people_tracker-1] [INFO] [1795893105.104693050] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.01 m/s
+[people_tracker-1] [INFO] [1795893106.937470815] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-3.2, -0.6) moving 0.39 m/s
+[people_tracker-1] [INFO] [1795893108.257093610] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[height_map_node-3] [INFO] [1795893109.845598300] [height_map_3d]: 3D map: 132151 voxels shown, 724 scans used, 2 TF misses, floor fix -0.24 m
+[people_tracker-1] [INFO] [1795893110.020452562] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-2.6, -0.6) moving 0.01 m/s
+[cloud_people_filter-2] [INFO] [1795893110.324416438] [cloud_people_filter]: PEOPLE FILTER: 2 people in view now (max 2), 4132108 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795893111.427507371] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893113.209420634] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-3.5, -0.6) moving 0.51 m/s
+[people_tracker-1] [INFO] [1795893114.545410701] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893116.251109273] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-4.7, -0.6) moving 0.38 m/s
+[people_tracker-1] [INFO] [1795893117.592113336] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893119.312170420] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-5.9, -0.6) moving 0.36 m/s
+[height_map_node-3] [INFO] [1795893120.120339598] [height_map_3d]: 3D map: 132151 voxels shown, 742 scans used, 2 TF misses, floor fix -0.22 m
+[people_tracker-1] [INFO] [1795893120.650930089] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893122.378057830] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-7.1, -0.6) moving 0.35 m/s
+[people_tracker-1] [INFO] [1795893123.723831667] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893125.446660077] [dynamic_tracker]: DYNAMIC OBSTACLE #31 at (-8.0, -0.6) moving 0.53 m/s
+[cloud_people_filter-2] [INFO] [1795893125.674849345] [cloud_people_filter]: PEOPLE FILTER: 2 people in view now (max 2), 4221619 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795893126.768753131] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893127.666582919] [dynamic_tracker]: DYNAMIC OBSTACLE #31 out of sight
+[people_tracker-1] [INFO] [1795893129.864918333] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[height_map_node-3] [INFO] [1795893130.294470870] [height_map_3d]: 3D map: 132151 voxels shown, 762 scans used, 2 TF misses, floor fix -0.25 m
+[people_tracker-1] [INFO] [1795893133.586006233] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893136.667619378] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893139.763141352] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [WARN] [1795893140.511804960] [dynamic_tracker]: DYNAMIC OBSTACLE #33 detected at (-7.9, -0.6)
+[height_map_node-3] [INFO] [1795893141.121098789] [height_map_3d]: 3D map: 132151 voxels shown, 779 scans used, 2 TF misses, floor fix -0.25 m
+[cloud_people_filter-2] [INFO] [1795893141.628211270] [cloud_people_filter]: PEOPLE FILTER: 2 people in view now (max 2), 4291202 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795893142.834969468] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893143.582984545] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-6.7, -0.6) moving 0.36 m/s
+[people_tracker-1] [INFO] [1795893145.885264221] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893146.624542597] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-5.5, -0.6) moving 0.38 m/s
+[people_tracker-1] [INFO] [1795893148.966970952] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893149.692571424] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-4.3, -0.6) moving 0.39 m/s
+[height_map_node-3] [INFO] [1795893151.267684055] [height_map_3d]: 3D map: 132151 voxels shown, 797 scans used, 2 TF misses, floor fix -0.26 m
+[people_tracker-1] [INFO] [1795893152.012625343] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893152.777460011] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-3.1, -0.6) moving 0.46 m/s
+[people_tracker-1] [INFO] [1795893155.058561623] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893155.815485889] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-2.6, -0.6) moving 0.01 m/s
+[cloud_people_filter-2] [INFO] [1795893156.938312876] [cloud_people_filter]: PEOPLE FILTER: 2 people in view now (max 2), 4384860 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795893158.135439747] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893158.891515910] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-3.6, -0.6) moving 0.45 m/s
+[people_tracker-1] [INFO] [1795893161.214641523] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[height_map_node-3] [INFO] [1795893161.396078656] [height_map_3d]: 3D map: 132151 voxels shown, 815 scans used, 2 TF misses, floor fix -0.20 m
+[people_tracker-1] [INFO] [1795893161.941595812] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-4.8, -0.6) moving 0.38 m/s
+[people_tracker-1] [INFO] [1795893164.253697286] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893165.618408027] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-6.0, -0.6) moving 0.42 m/s
+[people_tracker-1] [INFO] [1795893167.925515066] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893168.673593285] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-7.2, -0.6) moving 0.38 m/s
+[people_tracker-1] [INFO] [1795893170.978133691] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795893171.754670577] [dynamic_tracker]: DYNAMIC OBSTACLE #33 at (-8.0, -0.5) moving 1.14 m/s
+[height_map_node-3] [INFO] [1795893172.173083774] [height_map_3d]: 3D map: 132151 voxels shown, 831 scans used, 2 TF misses, floor fix -0.25 m
+[cloud_people_filter-2] [INFO] [1795893172.970482772] [cloud_people_filter]: PEOPLE FILTER: 2 people in view now (max 2), 4462048 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795893173.744077436] [dynamic_tracker]: DYNAMIC OBSTACLE #33 out of sight
+[people_tracker-1] [INFO] [1795893174.021120328] [dynamic_tracker]: DYNAMIC OBSTACLE #32 at (-1.6, 6.5) moving 0.00 m/s
