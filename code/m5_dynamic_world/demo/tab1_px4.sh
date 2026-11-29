@@ -2,7 +2,7 @@
 # Tab 1: build the NEW rescue_site world (building.sdf is not changed), copy models + latest code,
 # build, start PX4 + Gazebo (GPS off).
 source "$(dirname "$0")/env.sh"
-rm -f /tmp/m5_build_done
+rm -f /tmp/m5_build_done /tmp/m5_custom.env
 pkill -f "gz sim"; pkill -x px4; pkill -f "make px4_sitl"; pkill -x MicroXRCEAgent; pkill -x rviz2
 pkill -f "ros2 launch"; sleep 2
 GZ=~/PX4-Autopilot/Tools/simulation/gz

@@ -1,0 +1,8 @@
+start (-2.01, 8.68)
+areas 6: area 1 57 m2, area 2 42 m2, area 3 44 m2, area 4 28 m2, area 5 20 m2, area 6 19 m2
+seen while exploring 96%
+stop 1: (-2.28, 9.32) area 5
+stop 2: (0.92, 9.32) area 6
+stop 3: (11.32, 2.52) area 3
+route length 38.8 m
+SEARCH ROUTE DONE: 3/3 stops reached, home reached, flew 39.0 m in 128 s

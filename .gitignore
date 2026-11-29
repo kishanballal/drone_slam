@@ -8,3 +8,5 @@ __pycache__/
 build/
 install/
 log/
+# files waiting for Kishan to delete
+media/delete_me/

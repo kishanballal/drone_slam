@@ -37,7 +37,8 @@ def generate_launch_description():
         executable='rf2o_laser_odometry_node',
         name='rf2o_laser_odometry',
         output='screen',
-        parameters=[os.path.join(pkg, 'config', 'rf2o.yaml')],
+        parameters=[os.path.join(pkg, 'config', 'rf2o.yaml'),
+                    {'laser_scan_topic': LaunchConfiguration('rf2o_scan', default='/scan')}],
     )
 
     to_px4 = Node(

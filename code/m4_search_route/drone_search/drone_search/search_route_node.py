@@ -17,7 +17,7 @@ import zlib
 import numpy as np
 import rclpy
 from action_msgs.msg import GoalStatus
-from geometry_msgs.msg import Point
+from geometry_msgs.msg import Point, Twist
 from nav2_msgs.action import NavigateToPose
 from nav_msgs.msg import OccupancyGrid
 from rclpy.action import ActionClient
@@ -54,6 +54,11 @@ class SearchRoute(Node):
         p('base_frame', 'base_link')
         p('plan_cell', 0.2)
         p('see_radius', 5.0)
+        p('see_min', 0.0)                  # M6: floor closer than this is not 'seen' (3D LiDAR blind spot)
+        p('spin_at_stop', 0.0)             # M7: s of slow turning at each stop (narrow camera); 0 = off
+        p('spin_rate', 0.5)                # rad/s
+        p('cmd_vel_topic', '/cmd_vel')
+        p('explore_counts_as_seen', True)  # M7 camera looks forward only: false = plan as if nothing was seen
         p('stop_clearance', 0.8)
         p('travel_clearance', 0.5)
         p('door_split', 1.0)
@@ -68,10 +73,11 @@ class SearchRoute(Node):
         p('fixed_tour_xy', [0.0])          # old hand-written tour, only for the comparison print
         p('out_dir', os.path.expanduser('~/slam_drone/maps'))
         g = lambda n: self.get_parameter(n).value
-        self.P = {n: g(n) for n in ['map_frame', 'base_frame', 'plan_cell', 'see_radius',
+        self.P = {n: g(n) for n in ['map_frame', 'base_frame', 'plan_cell', 'see_radius', 'see_min',
                                     'stop_clearance', 'travel_clearance', 'door_split',
                                     'cover_goal', 'min_gain_m2', 'max_stops', 'home_xy',
                                     'goal_timeout', 'pause_at_stop', 'record_spacing',
+                                    'spin_at_stop', 'spin_rate', 'explore_counts_as_seen',
                                     'fixed_tour_xy', 'out_dir']}
 
         self.tf = Buffer()
@@ -84,6 +90,8 @@ class SearchRoute(Node):
         self.pub_mk = self.create_publisher(MarkerArray, '/search_route/markers', latched)
         self.pub_status = self.create_publisher(String, '/search_route/status', latched)
         self.nav = ActionClient(self, NavigateToPose, 'navigate_to_pose')
+        self.pub_cmd = self.create_publisher(Twist, g('cmd_vel_topic'), 10)
+        self.t_spin = 0.0
 
         self.flown = []            # (x, y) samples, >= record_spacing apart
         self.state = 'record'
@@ -98,6 +106,8 @@ class SearchRoute(Node):
         self.flown_route_start = 0
         self.create_timer(g('record_period'), self.record)
         self.create_timer(0.5, self.step)
+        if self.P['spin_at_stop'] > 0:
+            self.create_timer(0.1, self.spin_tick)
         self.get_logger().info('search_route ready: recording the flight path, '
                                'waiting for /search_route/start')
 
@@ -137,11 +147,18 @@ class SearchRoute(Node):
         t0 = time.time()
         grid = rc.Grid(m.data, m.info.width, m.info.height, m.info.resolution,
                        (m.info.origin.position.x, m.info.origin.position.y), self.P['plan_cell'])
-        res = rc.plan_route(grid, start, tuple(self.P['home_xy']), self.flown,
-                            see_radius=self.P['see_radius'], stop_clear=self.P['stop_clearance'],
-                            travel_clear=self.P['travel_clearance'], door_split=self.P['door_split'],
-                            cover_goal=self.P['cover_goal'], min_gain_m2=self.P['min_gain_m2'],
-                            max_stops=self.P['max_stops'])
+        flown = self.flown if self.P['explore_counts_as_seen'] else []
+        try:
+            res = rc.plan_route(grid, start, tuple(self.P['home_xy']), flown,
+                                see_radius=self.P['see_radius'], stop_clear=self.P['stop_clearance'],
+                                travel_clear=self.P['travel_clearance'], door_split=self.P['door_split'],
+                                cover_goal=self.P['cover_goal'], min_gain_m2=self.P['min_gain_m2'],
+                                max_stops=self.P['max_stops'], see_min=self.P['see_min'])
+        except Exception as e:     # e.g. drone outside the map: say so instead of crashing
+            self.say(f'SEARCH ROUTE DONE: planning failed ({type(e).__name__}: {e}); '
+                     f'is the drone inside the 2D map?')
+            self.state = 'done'
+            return
         dt = time.time() - t0
         fx = list(self.P['fixed_tour_xy'])
         cmp_txt = ''
@@ -223,9 +240,25 @@ class SearchRoute(Node):
         self.reached[self.idx] = ok
         self.get_logger().info(f'STOP {name}: {"SUCCEEDED" if ok else "FAILED"}')
         self.publish_markers()
+        last = self.idx == len(self.goals) - 1
         self.idx += 1
         self.t_pause = time.time() + self.P['pause_at_stop']
         self.state = 'pause'
+        if ok and not last and self.P['spin_at_stop'] > 0:
+            self.get_logger().info(f'   turning around for {self.P["spin_at_stop"]:.0f} s (camera looks ahead only)')
+            self.t_spin = time.time() + self.P['spin_at_stop']
+            self.t_pause = self.t_spin + self.P['pause_at_stop']
+
+    def spin_tick(self):
+        if self.state != 'pause' or self.t_spin <= 0.0:
+            return
+        if time.time() < self.t_spin:
+            t = Twist()
+            t.angular.z = float(self.P['spin_rate'])
+            self.pub_cmd.publish(t)
+        else:
+            self.pub_cmd.publish(Twist())     # stop turning, hover
+            self.t_spin = 0.0
 
     def finish(self):
         self.state = 'done'

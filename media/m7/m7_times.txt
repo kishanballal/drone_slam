@@ -1,0 +1,4 @@
+exploration: 242 s
+search route: 392 s
+total mission: 634 s
+Build C battery: ~21 min hover estimate -> mission uses 50 % of it

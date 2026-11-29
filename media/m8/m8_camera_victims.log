@@ -1,0 +1,165 @@
+[INFO] [launch]: All log files can be found below /home/kisha/.ros/log/2026-11-29-10-29-30-814433-HpHyperXomen-1962
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [depth_to_cloud-1]: process started with pid [1967]
+[INFO] [height_map_node-2]: process started with pid [1968]
+[INFO] [victim_detector_node-3]: process started with pid [1969]
+[depth_to_cloud-1] [INFO] [1795948171.295349693] [depth_to_cloud]: depth camera -> /camera/points: every 2. frame, every 4. pixel, 0.35-5.0 m, stereo noise on
+[victim_detector_node-3] [INFO] [1795948171.375287077] [victim_detector]: Victim detector running (waiting for /map_3d)
+[depth_to_cloud-1] [INFO] [1795948171.675131011] [depth_to_cloud]: camera 320x240, fx 217: 4800 points per cloud
+[height_map_node-2] [INFO] [1795948171.828116792] [height_map_3d]: 3D map: listening on /camera/points, map frame 'map'
+[height_map_node-2] [WARN] [1795948171.895668745] [height_map_3d]: waiting for PX4 odometry on /fmu/out/vehicle_odometry
+[depth_to_cloud-1] [INFO] [1795948174.151369387] [depth_to_cloud]: 6 clouds sent from 13 depth frames
+[height_map_node-2] [INFO] [1795948174.151930845] [height_map_3d]: 3D map: 0 voxels shown, 0 scans used, 0 TF misses, floor fix +0.00 m
+[height_map_node-2] [INFO] [1795948184.336518992] [height_map_3d]: 3D map: 1238 voxels shown, 22 scans used, 0 TF misses, floor fix -0.32 m
+[height_map_node-2] [INFO] [1795948194.388368695] [height_map_3d]: 3D map: 2271 voxels shown, 47 scans used, 0 TF misses, floor fix +0.33 m
+[height_map_node-2] [INFO] [1795948206.386301574] [height_map_3d]: 3D map: 6559 voxels shown, 77 scans used, 0 TF misses, floor fix -0.32 m
+[depth_to_cloud-1] [INFO] [1795948211.860110810] [depth_to_cloud]: 93 clouds sent from 186 depth frames
+[height_map_node-2] [INFO] [1795948217.864166255] [height_map_3d]: 3D map: 7323 voxels shown, 102 scans used, 0 TF misses, floor fix -0.32 m
+[height_map_node-2] [INFO] [1795948227.892989320] [height_map_3d]: 3D map: 8956 voxels shown, 127 scans used, 0 TF misses, floor fix -0.32 m
+[height_map_node-2] [INFO] [1795948237.895100281] [height_map_3d]: 3D map: 11629 voxels shown, 152 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948241.890609299] [depth_to_cloud]: 168 clouds sent from 336 depth frames
+[victim_detector_node-3] [WARN] [1795948247.271631942] [victim_detector]: VICTIM 1 FOUND (lying) at x=3.25 y=-4.55, 0.25 m from nearest true victim
+[height_map_node-2] [INFO] [1795948249.268386381] [height_map_3d]: 3D map: 16977 voxels shown, 177 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948261.266968322] [height_map_3d]: 3D map: 18457 voxels shown, 207 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948271.270711065] [height_map_3d]: 3D map: 19629 voxels shown, 232 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948273.262485980] [depth_to_cloud]: 243 clouds sent from 486 depth frames
+[victim_detector_node-3] [WARN] [1795948278.628648757] [victim_detector]: VICTIM 2 FOUND (lying) at x=8.45 y=5.52, 0.15 m from nearest true victim
+[height_map_node-2] [INFO] [1795948282.624728799] [height_map_3d]: 3D map: 25334 voxels shown, 257 scans used, 0 TF misses, floor fix -0.33 m
+[victim_detector_node-3] [WARN] [1795948284.629801522] [victim_detector]: VICTIM 3 FOUND (sitting) at x=3.38 y=6.84, 5.39 m from nearest true victim
+[height_map_node-2] [INFO] [1795948294.624640523] [height_map_3d]: 3D map: 28169 voxels shown, 287 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948304.616845447] [depth_to_cloud]: 318 clouds sent from 636 depth frames
+[height_map_node-2] [INFO] [1795948304.625298759] [height_map_3d]: 3D map: 29353 voxels shown, 312 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948315.935897741] [height_map_3d]: 3D map: 31799 voxels shown, 337 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948327.937281129] [height_map_3d]: 3D map: 36284 voxels shown, 367 scans used, 0 TF misses, floor fix -0.33 m
+[victim_detector_node-3] [WARN] [1795948331.949469726] [victim_detector]: VICTIM 4 FOUND (sitting) at x=-3.05 y=6.48, 0.13 m from nearest true victim
+[depth_to_cloud-1] [INFO] [1795948335.925754975] [depth_to_cloud]: 393 clouds sent from 786 depth frames
+[height_map_node-2] [INFO] [1795948337.940185136] [height_map_3d]: 3D map: 37703 voxels shown, 392 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948349.387647217] [height_map_3d]: 3D map: 40788 voxels shown, 417 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948361.385060995] [height_map_3d]: 3D map: 42577 voxels shown, 447 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948367.374180047] [depth_to_cloud]: 468 clouds sent from 936 depth frames
+[height_map_node-2] [INFO] [1795948371.391576119] [height_map_3d]: 3D map: 46498 voxels shown, 472 scans used, 0 TF misses, floor fix -0.33 m
+[victim_detector_node-3] [WARN] [1795948373.404408514] [victim_detector]: VICTIM 5 FOUND (sitting) at x=-7.93 y=-6.59, 0.12 m from nearest true victim
+[height_map_node-2] [INFO] [1795948382.728401763] [height_map_3d]: 3D map: 50307 voxels shown, 497 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948394.729857642] [height_map_3d]: 3D map: 52861 voxels shown, 527 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948398.709540400] [depth_to_cloud]: 543 clouds sent from 1086 depth frames
+[height_map_node-2] [INFO] [1795948406.728957361] [height_map_3d]: 3D map: 56571 voxels shown, 557 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948418.142586516] [height_map_3d]: 3D map: 58108 voxels shown, 582 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948430.120973518] [depth_to_cloud]: 618 clouds sent from 1236 depth frames
+[height_map_node-2] [INFO] [1795948430.135117606] [height_map_3d]: 3D map: 58834 voxels shown, 612 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948440.139342297] [height_map_3d]: 3D map: 60462 voxels shown, 637 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948451.504148102] [height_map_3d]: 3D map: 63896 voxels shown, 662 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948461.484393997] [depth_to_cloud]: 693 clouds sent from 1386 depth frames
+[height_map_node-2] [INFO] [1795948463.503679331] [height_map_3d]: 3D map: 65611 voxels shown, 692 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948475.501716946] [height_map_3d]: 3D map: 67127 voxels shown, 722 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948486.967384769] [height_map_3d]: 3D map: 70179 voxels shown, 747 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948492.950154273] [depth_to_cloud]: 768 clouds sent from 1536 depth frames
+[height_map_node-2] [INFO] [1795948496.975167774] [height_map_3d]: 3D map: 71472 voxels shown, 772 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948508.969224258] [height_map_3d]: 3D map: 72853 voxels shown, 802 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948520.300726030] [height_map_3d]: 3D map: 76368 voxels shown, 827 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948524.283103739] [depth_to_cloud]: 843 clouds sent from 1686 depth frames
+[height_map_node-2] [INFO] [1795948530.303070406] [height_map_3d]: 3D map: 78294 voxels shown, 852 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948542.307239296] [height_map_3d]: 3D map: 80805 voxels shown, 882 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948553.611117990] [height_map_3d]: 3D map: 82130 voxels shown, 907 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948555.584305166] [depth_to_cloud]: 918 clouds sent from 1836 depth frames
+[height_map_node-2] [INFO] [1795948565.608280558] [height_map_3d]: 3D map: 85669 voxels shown, 937 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948577.618729083] [height_map_3d]: 3D map: 85946 voxels shown, 967 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948586.882426557] [depth_to_cloud]: 993 clouds sent from 1986 depth frames
+[height_map_node-2] [INFO] [1795948588.903287167] [height_map_3d]: 3D map: 87286 voxels shown, 992 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948600.898942807] [height_map_3d]: 3D map: 87704 voxels shown, 1022 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948610.903331101] [height_map_3d]: 3D map: 89310 voxels shown, 1047 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948618.190092603] [depth_to_cloud]: 1068 clouds sent from 2136 depth frames
+[height_map_node-2] [INFO] [1795948622.209073940] [height_map_3d]: 3D map: 91693 voxels shown, 1072 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948632.212234378] [height_map_3d]: 3D map: 92349 voxels shown, 1097 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948642.213802679] [height_map_3d]: 3D map: 95991 voxels shown, 1122 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948649.526357161] [depth_to_cloud]: 1143 clouds sent from 2286 depth frames
+[height_map_node-2] [INFO] [1795948653.555630114] [height_map_3d]: 3D map: 97523 voxels shown, 1147 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948663.559885774] [height_map_3d]: 3D map: 98353 voxels shown, 1172 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948675.555803861] [height_map_3d]: 3D map: 100067 voxels shown, 1202 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948686.708930424] [height_map_3d]: 3D map: 100349 voxels shown, 1227 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948690.684888576] [depth_to_cloud]: 1243 clouds sent from 2486 depth frames
+[height_map_node-2] [INFO] [1795948698.708522140] [height_map_3d]: 3D map: 100599 voxels shown, 1257 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948710.717113393] [height_map_3d]: 3D map: 102602 voxels shown, 1287 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948721.918359497] [depth_to_cloud]: 1318 clouds sent from 2636 depth frames
+[height_map_node-2] [INFO] [1795948721.940266830] [height_map_3d]: 3D map: 103825 voxels shown, 1312 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948733.944213823] [height_map_3d]: 3D map: 104421 voxels shown, 1342 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948743.950716263] [height_map_3d]: 3D map: 104704 voxels shown, 1367 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948753.145430752] [depth_to_cloud]: 1393 clouds sent from 2786 depth frames
+[height_map_node-2] [INFO] [1795948755.173738307] [height_map_3d]: 3D map: 105979 voxels shown, 1392 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948767.180800763] [height_map_3d]: 3D map: 106723 voxels shown, 1422 scans used, 0 TF misses, floor fix -0.32 m
+[height_map_node-2] [INFO] [1795948779.178755080] [height_map_3d]: 3D map: 108223 voxels shown, 1452 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948784.462691443] [depth_to_cloud]: 1468 clouds sent from 2936 depth frames
+[height_map_node-2] [INFO] [1795948790.485037854] [height_map_3d]: 3D map: 108990 voxels shown, 1477 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948800.492381234] [height_map_3d]: 3D map: 109124 voxels shown, 1502 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948810.494000506] [height_map_3d]: 3D map: 109400 voxels shown, 1527 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948815.799184100] [depth_to_cloud]: 1543 clouds sent from 3086 depth frames
+[height_map_node-2] [INFO] [1795948821.827468657] [height_map_3d]: 3D map: 111231 voxels shown, 1552 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948833.833437461] [height_map_3d]: 3D map: 113348 voxels shown, 1582 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948845.824643074] [height_map_3d]: 3D map: 114378 voxels shown, 1612 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948857.315927801] [depth_to_cloud]: 1643 clouds sent from 3286 depth frames
+[height_map_node-2] [INFO] [1795948857.344199834] [height_map_3d]: 3D map: 114915 voxels shown, 1637 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948869.348077480] [height_map_3d]: 3D map: 116287 voxels shown, 1667 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948882.554901583] [height_map_3d]: 3D map: 116743 voxels shown, 1697 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948888.523257473] [depth_to_cloud]: 1718 clouds sent from 3436 depth frames
+[height_map_node-2] [INFO] [1795948892.557578686] [height_map_3d]: 3D map: 117765 voxels shown, 1722 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948904.549227416] [height_map_3d]: 3D map: 121128 voxels shown, 1752 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948914.549892903] [height_map_3d]: 3D map: 124410 voxels shown, 1777 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948919.616971574] [depth_to_cloud]: 1793 clouds sent from 3586 depth frames
+[height_map_node-2] [INFO] [1795948925.641337901] [height_map_3d]: 3D map: 125482 voxels shown, 1802 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948935.647755359] [height_map_3d]: 3D map: 126143 voxels shown, 1827 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948947.639767122] [height_map_3d]: 3D map: 126257 voxels shown, 1857 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795948951.220265255] [depth_to_cloud]: 1868 clouds sent from 3736 depth frames
+[height_map_node-2] [INFO] [1795948959.250765138] [height_map_3d]: 3D map: 126635 voxels shown, 1882 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948969.258428702] [height_map_3d]: 3D map: 126659 voxels shown, 1907 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948981.249533870] [height_map_3d]: 3D map: 126760 voxels shown, 1937 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795948989.219612792] [height_map_3d]: saved 185047 points to /home/kisha/slam_drone/maps/map3d_20261129_104308.ply
+[depth_to_cloud-1] [INFO] [1795948992.557307802] [depth_to_cloud]: 1968 clouds sent from 3936 depth frames
+[height_map_node-2] [INFO] [1795948992.584729075] [height_map_3d]: 3D map: 126796 voxels shown, 1962 scans used, 0 TF misses, floor fix -0.32 m
+[height_map_node-2] [INFO] [1795949004.587690115] [height_map_3d]: 3D map: 126800 voxels shown, 1992 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795949014.610115108] [height_map_3d]: 3D map: 126800 voxels shown, 2017 scans used, 0 TF misses, floor fix -0.33 m
+[depth_to_cloud-1] [INFO] [1795949024.007848454] [depth_to_cloud]: 2043 clouds sent from 4086 depth frames
+[height_map_node-2] [INFO] [1795949026.039079205] [height_map_3d]: 3D map: 126800 voxels shown, 2042 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949038.023747812] [height_map_3d]: 3D map: 126800 voxels shown, 2072 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949048.028539492] [height_map_3d]: 3D map: 126810 voxels shown, 2097 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949055.464952730] [depth_to_cloud]: 2118 clouds sent from 4236 depth frames
+[height_map_node-2] [INFO] [1795949059.485479521] [height_map_3d]: 3D map: 126813 voxels shown, 2122 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949071.486207635] [height_map_3d]: 3D map: 126813 voxels shown, 2152 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949084.890008034] [height_map_3d]: 3D map: 126813 voxels shown, 2182 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949086.869243190] [depth_to_cloud]: 2193 clouds sent from 4386 depth frames
+[height_map_node-2] [INFO] [1795949096.891065888] [height_map_3d]: 3D map: 126813 voxels shown, 2212 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949108.888654953] [height_map_3d]: 3D map: 126813 voxels shown, 2242 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949118.255945865] [depth_to_cloud]: 2268 clouds sent from 4536 depth frames
+[height_map_node-2] [INFO] [1795949120.273914472] [height_map_3d]: 3D map: 126813 voxels shown, 2267 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949130.278794497] [height_map_3d]: 3D map: 126813 voxels shown, 2292 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949140.280762359] [height_map_3d]: 3D map: 126813 voxels shown, 2317 scans used, 0 TF misses, floor fix -0.35 m
+[depth_to_cloud-1] [INFO] [1795949148.263119513] [depth_to_cloud]: 2343 clouds sent from 4686 depth frames
+[height_map_node-2] [INFO] [1795949151.935378245] [height_map_3d]: 3D map: 126813 voxels shown, 2342 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949163.934184618] [height_map_3d]: 3D map: 126813 voxels shown, 2372 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949175.936676541] [height_map_3d]: 3D map: 126813 voxels shown, 2402 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949179.916819226] [depth_to_cloud]: 2418 clouds sent from 4836 depth frames
+[height_map_node-2] [INFO] [1795949187.476026049] [height_map_3d]: 3D map: 126814 voxels shown, 2427 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949197.477428530] [height_map_3d]: 3D map: 126816 voxels shown, 2452 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949207.479055046] [height_map_3d]: 3D map: 126817 voxels shown, 2477 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949211.459184794] [depth_to_cloud]: 2493 clouds sent from 4986 depth frames
+[height_map_node-2] [INFO] [1795949220.881229733] [height_map_3d]: 3D map: 126818 voxels shown, 2507 scans used, 0 TF misses, floor fix -0.33 m
+[height_map_node-2] [INFO] [1795949232.881701038] [height_map_3d]: 3D map: 126818 voxels shown, 2537 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949242.863653975] [depth_to_cloud]: 2568 clouds sent from 5136 depth frames
+[height_map_node-2] [INFO] [1795949242.885013914] [height_map_3d]: 3D map: 126818 voxels shown, 2562 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949254.837459432] [height_map_3d]: 3D map: 126844 voxels shown, 2587 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949266.831623698] [height_map_3d]: 3D map: 126845 voxels shown, 2617 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949274.814737739] [depth_to_cloud]: 2643 clouds sent from 5286 depth frames
+[height_map_node-2] [INFO] [1795949276.835140662] [height_map_3d]: 3D map: 126846 voxels shown, 2642 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949288.576451020] [height_map_3d]: 3D map: 126846 voxels shown, 2667 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949300.573839595] [height_map_3d]: 3D map: 126846 voxels shown, 2697 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949306.556250224] [depth_to_cloud]: 2718 clouds sent from 5436 depth frames
+[height_map_node-2] [INFO] [1795949310.579846208] [height_map_3d]: 3D map: 126847 voxels shown, 2722 scans used, 0 TF misses, floor fix -0.35 m
+[height_map_node-2] [INFO] [1795949322.388782124] [height_map_3d]: 3D map: 126848 voxels shown, 2747 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949334.382091073] [height_map_3d]: 3D map: 126848 voxels shown, 2777 scans used, 0 TF misses, floor fix -0.34 m
+[depth_to_cloud-1] [INFO] [1795949338.365966080] [depth_to_cloud]: 2793 clouds sent from 5586 depth frames
+[height_map_node-2] [INFO] [1795949344.382596145] [height_map_3d]: 3D map: 126848 voxels shown, 2802 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949356.201928707] [height_map_3d]: 3D map: 126849 voxels shown, 2827 scans used, 0 TF misses, floor fix -0.34 m
+[height_map_node-2] [INFO] [1795949368.223667584] [height_map_3d]: 3D map: 126854 voxels shown, 2857 scans used, 0 TF misses, floor fix -0.35 m
+[depth_to_cloud-1] [INFO] [1795949370.197440721] [depth_to_cloud]: 2868 clouds sent from 5736 depth frames
+[height_map_node-2] [INFO] [1795949380.215358014] [height_map_3d]: 3D map: 126854 voxels shown, 2887 scans used, 0 TF misses, floor fix -0.35 m
+[height_map_node-2] [INFO] [1795949392.216673978] [height_map_3d]: 3D map: 126854 voxels shown, 2912 scans used, 0 TF misses, floor fix -0.35 m
+[depth_to_cloud-1] [INFO] [1795949402.193250232] [depth_to_cloud]: 2943 clouds sent from 5886 depth frames
+[height_map_node-2] [INFO] [1795949404.214761967] [height_map_3d]: 3D map: 126859 voxels shown, 2942 scans used, 0 TF misses, floor fix -0.34 m

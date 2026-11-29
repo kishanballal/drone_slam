@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- M8: the Build D (Rs 60k, camera only) drone. NO LiDAR at all.
+       * OAK-D Lite-like depth camera, same as M7: 73 deg wide, tilted 20 deg down,
+         320x240 at 5 Hz. It now does three jobs: 2D scan (map + Nav2), 3D map, victims.
+       * MTF-01-like optical flow + ToF sensor: Gazebo has no cheap flow sensor, so this
+         plugin gives the true motion and flow_odom adds the sensor's errors
+         (scale error, noise, slow heading drift) before anything uses it.
+     Flight dynamics stay the x500's (no 330 mm model in PX4); sensors and computing are Build D's. -->
+<sdf version="1.9">
+  <model name="x500_camonly">
+    <include merge="true">
+      <uri>x500</uri>
+    </include>
+
+    <link name="camera_link">
+      <pose relative_to="base_link">0.15 0 0.05 0 0.35 0</pose>
+      <inertial>
+        <mass>0.061</mass>
+        <inertia><ixx>1e-5</ixx><iyy>1e-5</iyy><izz>1e-5</izz></inertia>
+      </inertial>
+      <visual name="visual">
+        <geometry><box><size>0.02 0.09 0.027</size></box></geometry>
+      </visual>
+      <sensor name="oakd_lite" type="rgbd_camera">
+        <gz_frame_id>camera_optical</gz_frame_id>
+        <topic>camera</topic>
+        <always_on>true</always_on>
+        <update_rate>5</update_rate>
+        <visualize>false</visualize>
+        <camera>
+          <horizontal_fov>1.27</horizontal_fov>
+          <image><width>320</width><height>240</height><format>R8G8B8</format></image>
+          <clip><near>0.3</near><far>8.0</far></clip>
+          <depth_camera><clip><near>0.3</near><far>8.0</far></clip></depth_camera>
+        </camera>
+      </sensor>
+    </link>
+    <joint name="camera_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>camera_link</child>
+    </joint>
+
+    <!-- true motion for the simulated flow sensor (errors are added in flow_odom) -->
+    <plugin filename="gz-sim-odometry-publisher-system" name="gz::sim::systems::OdometryPublisher">
+      <dimensions>3</dimensions>
+      <odom_frame>odom</odom_frame>
+      <robot_base_frame>base_link</robot_base_frame>
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <odom_topic>/m8/flow_truth</odom_topic>
+    </plugin>
+  </model>
+</sdf>

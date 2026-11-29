@@ -38,6 +38,9 @@ def generate_launch_description():
         DeclareLaunchArgument('base_pkg', default_value='slam_drone'),
         DeclareLaunchArgument('base_launch', default_value='m2a.launch.py'),
         DeclareLaunchArgument('altitude', default_value='1.5'),
+        # M6 swaps in its own bridge (flight height can change in the air); M2b-M5 keep the default
+        DeclareLaunchArgument('bridge_pkg', default_value='drone_explore'),
+        DeclareLaunchArgument('bridge_exe', default_value='cmd_vel_bridge'),
         DeclareLaunchArgument('nav2_delay', default_value='8.0',
                               description='Seconds to wait for SLAM/TF before starting Nav2'),
     ]
@@ -50,7 +53,8 @@ def generate_launch_description():
         condition=IfCondition(LaunchConfiguration('with_base')))
 
     bridge = Node(
-        package='drone_explore', executable='cmd_vel_bridge', name='cmd_vel_bridge',
+        package=LaunchConfiguration('bridge_pkg'), executable=LaunchConfiguration('bridge_exe'),
+        name='cmd_vel_bridge',
         output='screen',
         parameters=[bridge_params,
                     {'altitude': ParameterValue(LaunchConfiguration('altitude'), value_type=float)}])

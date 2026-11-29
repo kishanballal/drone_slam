@@ -1,0 +1,18 @@
+start (4.28, 4.83)
+areas 3: area 1 53 m2, area 2 54 m2, area 3 144 m2
+seen while exploring 0%
+stop 1: (6.50, -4.30) area 1
+stop 2: (3.70, -4.70) area 1
+stop 3: (4.90, -2.30) area 1
+stop 4: (5.70, 0.50) area 3
+stop 5: (6.10, 4.90) area 3
+stop 6: (3.30, 5.70) area 3
+stop 7: (-4.30, 6.10) area 3
+stop 8: (-6.30, 4.50) area 3
+stop 9: (-8.30, 3.30) area 3
+stop 10: (-6.30, -1.50) area 3
+stop 11: (-6.30, -4.30) area 2
+stop 12: (-4.30, -4.70) area 2
+stop 13: (-3.50, -0.70) area 3
+route length 61.5 m | old fixed 9-stop tour from here: 75.0 m -> 18% shorter
+SEARCH ROUTE DONE: 13/13 stops reached, home reached, flew 58.1 m in 402 s

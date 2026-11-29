@@ -1,0 +1,14 @@
+#!/bin/sh
+#
+# @name Gazebo x500 budget (Build C): 2D LiDAR + depth camera, GPS-denied
+#
+# @type Quadrotor
+#
+# Exactly airframe 4097 (M2a: GPS off, EKF2 uses rf2o laser odometry).
+# Only the Gazebo model differs: LD19-like 2D LiDAR + OAK-D Lite-like depth camera, no 3D LiDAR.
+
+PX4_SIM_MODEL=${PX4_SIM_MODEL:=x500_budget}
+
+. ${R}etc/init.d-posix/airframes/4097_gz_x500_lidar_3d_ev
+
+echo "M7: budget drone (2D LiDAR + 320x240 @ 5 Hz depth camera, no 3D LiDAR)"

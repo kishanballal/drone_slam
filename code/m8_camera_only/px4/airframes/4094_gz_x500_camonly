@@ -1,0 +1,14 @@
+#!/bin/sh
+#
+# @name Gazebo x500 camera-only (Build D), GPS-denied
+#
+# @type Quadrotor
+#
+# Exactly airframe 4097 (M2a: GPS off, EKF2 takes position from /fmu/in/vehicle_visual_odometry).
+# Here that position comes from the simulated MTF-01 flow sensor (flow_odom), not from rf2o.
+
+PX4_SIM_MODEL=${PX4_SIM_MODEL:=x500_camonly}
+
+. ${R}etc/init.d-posix/airframes/4097_gz_x500_lidar_3d_ev
+
+echo "M8: camera-only drone (depth camera + flow sensor, no LiDAR)"

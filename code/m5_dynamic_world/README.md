@@ -32,4 +32,32 @@ Run: `code\m5_dynamic_world\demo\run_m5_demo.bat` (add `gui` for recordings). Re
 Offline tests: `python3 -m pytest -q drone_dynamic/test` (world checks: victims and walking paths clear of
 furniture, every victim reachable through the doors with drone clearance; people-filter geometry).
 
-**Gazebo run (Nov 29, 2026):** all 5 victims found (0.07-0.45 m), 3 walking people tracked live and kept out of the 3D map (1.8 M people points removed), the drone planned 7 search stops for this new building by itself and reached all of them (72 m), 2D map clean. Mission 554 s.
+## Run it in someone else's building (custom world)
+
+If someone hands you their own Gazebo world (`.sdf` / `.world`, or a single building `<model>` file),
+the drone can fly it without any changes to their file:
+
+```
+code\m5_dynamic_world\demo\run_custom_world.bat WORLD_FILE "x,y" ["x,y,lying/x,y,sitting"] [gui]
+```
+
+- `WORLD_FILE`: a file name inside `code\m5_dynamic_world\custom_worlds\`, or a full Windows path.
+  If their world needs its own models, put the model folders in a `models\` folder next to the file.
+- `"x,y"`: a free spot in their world where the drone takes off (0.8 m clear of walls; it is checked).
+- victims (optional): our victim models are dropped at those spots so victim detection can be shown.
+- What happens: `tools/prepare_custom_world.py` keeps their walls, furniture, models and `<actor>`
+  people, and swaps their physics, plugins, sun, ground and GUI settings for ours (from building.sdf,
+  which is known to work with PX4 and our sensors). The world is saved as `custom_site.sdf`, PX4
+  starts with the drone at the start spot (`PX4_GZ_MODEL_POSE`), then the normal M5 pipeline runs:
+  explore (up to 8 min), 2D + 3D map, own search route, victims pinned. No walkers are added.
+- Results: `media\custom\<world name>\` (maps, 3D map, victims.csv, search route, run log, times).
+- Limits: doorways need about 1.6 m or more for the x500 + Nav2 safety margin (the M2b building's
+  doors were widened from 1.0 to 1.8 m for the same reason); a single floor; floor at height 0.
+
+Try it with the sample office (`custom_worlds/sample_office.sdf`, L-shaped, 6 rooms, 20 m x 18 m):
+
+```
+run_custom_world.bat sample_office.sdf "4,4" "17,6.5,lying/11,1.5,sitting/2,16.3,lying/5.8,14.5,sitting" gui
+```
+
+![sample office](custom_worlds/sample_office_preview.png)

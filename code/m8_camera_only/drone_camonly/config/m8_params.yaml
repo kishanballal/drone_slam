@@ -1,0 +1,26 @@
+# M8 (Build D, camera only). Lists of numbers MUST be written with decimals (1.0, not 1).
+camera_guard:
+  ros__parameters:
+    use_sim_time: true
+    max_minutes: 30.0     # the camera is now also the drone's only obstacle sensor
+depth_to_scan:
+  ros__parameters:
+    use_sim_time: true
+    stride: 2             # 160x120 points per frame for the scan
+    range_max: 5.0
+flow_odom:
+  ros__parameters:
+    use_sim_time: true
+    scale_err: 0.015
+    vel_noise: 0.05
+    yaw_walk_deg: 0.1
+    yaw_tau: 60.0
+laser_odom_to_px4:
+  ros__parameters:
+    use_sim_time: true
+cam_mapper:
+  ros__parameters:
+    use_sim_time: true
+    size_m: 40.0
+    resolution: 0.05
+    free_range: 5.0

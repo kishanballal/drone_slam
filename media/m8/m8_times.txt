@@ -1,0 +1,4 @@
+exploration: 365 s
+search route: 413 s
+total mission: 778 s
+Build D battery: ~22 min hover estimate -> mission uses 58 % of it

@@ -1,0 +1,3 @@
+exploration: 265 s
+search route: 132 s
+total mission: 397 s

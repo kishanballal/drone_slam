@@ -1,0 +1,242 @@
+[INFO] [launch]: All log files can be found below /home/kisha/.ros/log/2026-11-29-08-29-56-037156-HpHyperXomen-1860
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [floor_height_map-1]: process started with pid [1866]
+[INFO] [floor_victims-2]: process started with pid [1867]
+[INFO] [height_planner-3]: process started with pid [1868]
+[INFO] [floor_manager-4]: process started with pid [1869]
+[INFO] [map_view-5]: process started with pid [1870]
+[INFO] [floor_search_route-6]: process started with pid [1871]
+[height_planner-3] [INFO] [1795940996.657064766] [height_planner]: height planner ready (preferred 1.5 m above the floor)
+[floor_search_route-6] [INFO] [1795940997.216768281] [search_route]: search_route ready: recording the flight path, waiting for /search_route/start
+[floor_manager-4] [INFO] [1795940997.235611404] [floor_manager]: floor manager ready: floor 1 (z 0.0 m)
+[floor_victims-2] [INFO] [1795940997.359176940] [victim_detector]: Victim detector running (waiting for /map_3d)
+[floor_height_map-1] [INFO] [1795940997.384586327] [height_map_3d]: 3D map: listening on /lidar_3d/points, map frame 'world'
+[floor_height_map-1] [INFO] [1795940997.389605312] [height_map_3d]: 3D map: 0 voxels shown, 0 scans used, 0 TF misses, floor fix +0.00 m
+[height_planner-3] [INFO] [1795940997.539171146] [height_planner]: HEIGHT 1.46 -> 1.50 m: open space
+[floor_height_map-1] [INFO] [1795941009.186325591] [height_map_3d]: 3D map: 15002 voxels shown, 16 scans used, 0 TF misses, floor fix -0.29 m
+[floor_victims-2] [WARN] [1795941018.723441106] [victim_detector]: VICTIM 1 FOUND (sitting) on floor 1 at x=-3.79 y=-2.39, 0.24 m from nearest true victim
+[floor_height_map-1] [INFO] [1795941020.877339165] [height_map_3d]: 3D map: 16141 voxels shown, 33 scans used, 0 TF misses, floor fix -0.28 m
+[floor_height_map-1] [INFO] [1795941031.397379678] [height_map_3d]: 3D map: 23149 voxels shown, 48 scans used, 0 TF misses, floor fix -0.24 m
+[height_planner-3] [INFO] [1795941038.509810294] [height_planner]: HEIGHT 1.51 -> 1.51 m: SQUEEZED, holding height: ceiling 0.95 m above
+[floor_height_map-1] [INFO] [1795941041.841470757] [height_map_3d]: 3D map: 29501 voxels shown, 63 scans used, 0 TF misses, floor fix -0.24 m
+[height_planner-3] [INFO] [1795941042.874572213] [height_planner]: HEIGHT 1.50 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941043.721791153] [height_planner]: HEIGHT 1.50 -> 1.50 m: SQUEEZED, holding height: ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941043.922945297] [height_planner]: HEIGHT 1.49 -> 1.50 m: open space
+[floor_height_map-1] [INFO] [1795941053.758423001] [height_map_3d]: 3D map: 44643 voxels shown, 77 scans used, 0 TF misses, floor fix -0.24 m
+[floor_victims-2] [WARN] [1795941053.780774810] [victim_detector]: VICTIM 2 FOUND (lying) on floor 1 at x=0.39 y=6.01, 0.11 m from nearest true victim
+[floor_height_map-1] [INFO] [1795941064.214817582] [height_map_3d]: 3D map: 53840 voxels shown, 90 scans used, 0 TF misses, floor fix -0.24 m
+[height_planner-3] [INFO] [1795941070.349270945] [height_planner]: HEIGHT 1.50 -> 1.25 m: fly lower: ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941072.266701514] [height_planner]: HEIGHT 1.29 -> 1.29 m: SQUEEZED, holding height: ceiling 1.15 m above
+[height_planner-3] [INFO] [1795941072.495221155] [height_planner]: HEIGHT 1.28 -> 1.25 m: fly lower: ceiling 1.85 m above
+[floor_height_map-1] [INFO] [1795941074.827602516] [height_map_3d]: 3D map: 60926 voxels shown, 104 scans used, 0 TF misses, floor fix -0.24 m
+[height_planner-3] [INFO] [1795941078.885964734] [height_planner]: HEIGHT 1.24 -> 1.24 m: SQUEEZED, holding height: obstacle 1.85 m high below, ceiling 1.85 m above
+[floor_victims-2] [WARN] [1795941082.703222070] [victim_detector]: VICTIM 3 FOUND (lying) on floor 1 at x=7.52 y=-1.81, 0.19 m from nearest true victim
+[floor_height_map-1] [INFO] [1795941086.900193136] [height_map_3d]: 3D map: 69932 voxels shown, 115 scans used, 0 TF misses, floor fix -0.24 m
+[height_planner-3] [INFO] [1795941087.754003185] [height_planner]: HEIGHT 1.28 -> 1.25 m: fly lower: ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941088.401820474] [height_planner]: HEIGHT 1.27 -> 1.27 m: SQUEEZED, holding height: obstacle 1.75 m high below, ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941089.448231931] [height_planner]: HEIGHT 1.26 -> 1.25 m: fly lower: ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941090.286876365] [height_planner]: HEIGHT 1.26 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941091.325740787] [height_planner]: HEIGHT 1.38 -> 1.95 m: fly higher: obstacle 1.35 m high below
+[floor_height_map-1] [INFO] [1795941097.525262823] [height_map_3d]: 3D map: 75227 voxels shown, 132 scans used, 0 TF misses, floor fix -0.26 m
+[height_planner-3] [INFO] [1795941104.723518881] [height_planner]: HEIGHT 2.14 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941105.129848815] [height_planner]: HEIGHT 2.07 -> 2.07 m: SQUEEZED, holding height: ceiling 1.25 m above
+[height_planner-3] [INFO] [1795941105.788400820] [height_planner]: HEIGHT 1.99 -> 1.05 m: fly lower: ceiling 1.65 m above
+[height_planner-3] [INFO] [1795941106.407500593] [height_planner]: HEIGHT 1.96 -> 1.96 m: SQUEEZED, holding height: ceiling 1.35 m above
+[floor_height_map-1] [INFO] [1795941108.104130246] [height_map_3d]: 3D map: 80554 voxels shown, 145 scans used, 0 TF misses, floor fix -0.24 m
+[floor_height_map-1] [INFO] [1795941120.000754359] [height_map_3d]: 3D map: 83258 voxels shown, 158 scans used, 0 TF misses, floor fix -0.24 m
+[floor_height_map-1] [INFO] [1795941130.576584303] [height_map_3d]: 3D map: 83405 voxels shown, 173 scans used, 0 TF misses, floor fix -0.26 m
+[floor_search_route-6] [INFO] [1795941130.789111681] [search_route]: SEARCH ROUTE PLAN: map split into 3 areas, 97% of the floor already seen while exploring, 2 stops cover 71% of the rest, route 29.1 m (planned in 1.2 s)
+[floor_search_route-6] [INFO] [1795941130.789883150] [search_route]:   stop 1: (-1.0, 7.0) in area 3
+[floor_search_route-6] [INFO] [1795941130.790286893] [search_route]:   stop 2: (3.0, 1.0) in area 2
+[floor_search_route-6] [INFO] [1795941130.798406707] [search_route]: == stop 1/2 (area 3): (-1.0, 7.0) ==
+[floor_height_map-1] [INFO] [1795941141.193054458] [height_map_3d]: 3D map: 86283 voxels shown, 190 scans used, 0 TF misses, floor fix -0.24 m
+[height_planner-3] [INFO] [1795941145.031969774] [height_planner]: HEIGHT 1.93 -> 2.35 m: fly higher: obstacle 1.75 m high below
+[height_planner-3] [INFO] [1795941145.886219297] [height_planner]: HEIGHT 2.02 -> 2.02 m: SQUEEZED, holding height: obstacle 1.55 m high below, ceiling 1.25 m above
+[height_planner-3] [INFO] [1795941146.302553595] [height_planner]: HEIGHT 2.08 -> 2.05 m: fly higher: obstacle 1.45 m high below
+[height_planner-3] [INFO] [1795941150.152205810] [height_planner]: HEIGHT 1.89 -> 1.50 m: open space
+[floor_height_map-1] [INFO] [1795941153.147418716] [height_map_3d]: 3D map: 88731 voxels shown, 203 scans used, 0 TF misses, floor fix -0.26 m
+[floor_height_map-1] [INFO] [1795941163.609119180] [height_map_3d]: 3D map: 90776 voxels shown, 216 scans used, 0 TF misses, floor fix -0.24 m
+[floor_search_route-6] [INFO] [1795941164.429872760] [search_route]: STOP stop 1/2 (area 3): SUCCEEDED
+[floor_search_route-6] [INFO] [1795941167.258639586] [search_route]: == stop 2/2 (area 2): (3.0, 1.0) ==
+[floor_height_map-1] [INFO] [1795941174.115025844] [height_map_3d]: 3D map: 93471 voxels shown, 232 scans used, 0 TF misses, floor fix -0.25 m
+[floor_height_map-1] [INFO] [1795941186.122175336] [height_map_3d]: 3D map: 95229 voxels shown, 244 scans used, 0 TF misses, floor fix -0.26 m
+[floor_height_map-1] [INFO] [1795941196.692541991] [height_map_3d]: 3D map: 96120 voxels shown, 257 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941197.735446380] [height_planner]: HEIGHT 1.50 -> 1.75 m: fly higher: obstacle 1.15 m high below
+[height_planner-3] [INFO] [1795941197.951782806] [height_planner]: HEIGHT 1.50 -> 1.50 m: SQUEEZED, holding height: obstacle 1.85 m high below, ceiling 2.95 m above
+[height_planner-3] [INFO] [1795941199.603085899] [height_planner]: HEIGHT 1.51 -> 1.75 m: fly higher: obstacle 1.15 m high below
+[height_planner-3] [INFO] [1795941200.027994519] [height_planner]: HEIGHT 1.53 -> 1.53 m: SQUEEZED, holding height: obstacle 1.85 m high below, ceiling 2.95 m above
+[height_planner-3] [INFO] [1795941200.251587462] [height_planner]: HEIGHT 1.55 -> 1.85 m: fly higher: obstacle 1.25 m high below
+[height_planner-3] [INFO] [1795941201.752968539] [height_planner]: HEIGHT 1.71 -> 1.71 m: SQUEEZED, holding height: obstacle 1.85 m high below, ceiling 2.95 m above
+[height_planner-3] [INFO] [1795941201.962416590] [height_planner]: HEIGHT 1.72 -> 1.85 m: fly higher: obstacle 1.25 m high below
+[height_planner-3] [INFO] [1795941202.395145948] [height_planner]: HEIGHT 1.73 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941203.672730402] [height_planner]: HEIGHT 1.59 -> 2.25 m: fly higher: obstacle 1.65 m high below
+[height_planner-3] [INFO] [1795941205.160261388] [height_planner]: HEIGHT 1.77 -> 1.77 m: SQUEEZED, holding height: obstacle 1.95 m high below, ceiling 2.95 m above
+[height_planner-3] [INFO] [1795941205.801112355] [height_planner]: HEIGHT 1.87 -> 2.15 m: fly higher: obstacle 1.55 m high below
+[height_planner-3] [INFO] [1795941206.406639629] [height_planner]: HEIGHT 1.91 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941206.834434244] [height_planner]: HEIGHT 1.96 -> 2.15 m: fly higher: obstacle 1.55 m high below
+[floor_height_map-1] [INFO] [1795941207.269880660] [height_map_3d]: 3D map: 100139 voxels shown, 272 scans used, 0 TF misses, floor fix -0.24 m
+[floor_search_route-6] [INFO] [1795941209.066963053] [search_route]: STOP stop 2/2 (area 2): SUCCEEDED
+[height_planner-3] [INFO] [1795941209.170911939] [height_planner]: HEIGHT 2.00 -> 1.50 m: open space
+[floor_search_route-6] [INFO] [1795941212.041487986] [search_route]: == home: (0.0, -0.0) ==
+[height_planner-3] [INFO] [1795941213.187737141] [height_planner]: HEIGHT 1.53 -> 1.25 m: fly lower: ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941213.608459078] [height_planner]: HEIGHT 1.51 -> 1.51 m: SQUEEZED, holding height: obstacle 1.85 m high below, ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941215.380110902] [height_planner]: HEIGHT 1.47 -> 1.25 m: fly lower: ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941218.339932980] [height_planner]: HEIGHT 1.06 -> 1.50 m: open space
+[floor_height_map-1] [INFO] [1795941219.234322375] [height_map_3d]: 3D map: 103873 voxels shown, 288 scans used, 0 TF misses, floor fix -0.24 m
+[height_planner-3] [INFO] [1795941220.504692314] [height_planner]: HEIGHT 1.32 -> 1.32 m: SQUEEZED, holding height: ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941220.714541327] [height_planner]: HEIGHT 1.36 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941220.915268833] [height_planner]: HEIGHT 1.39 -> 2.25 m: fly higher: obstacle 1.65 m high below
+[height_planner-3] [INFO] [1795941221.346018561] [height_planner]: HEIGHT 1.45 -> 1.45 m: SQUEEZED, holding height: ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941222.605053238] [height_planner]: HEIGHT 1.50 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941222.824879262] [height_planner]: HEIGHT 1.50 -> 1.75 m: fly higher: obstacle 1.15 m high below
+[height_planner-3] [INFO] [1795941223.224609643] [height_planner]: HEIGHT 1.52 -> 1.52 m: SQUEEZED, holding height: obstacle 1.85 m high below, ceiling 2.95 m above
+[height_planner-3] [INFO] [1795941224.925661269] [height_planner]: HEIGHT 1.55 -> 1.75 m: fly higher: obstacle 1.15 m high below
+[height_planner-3] [INFO] [1795941227.225183778] [height_planner]: HEIGHT 1.72 -> 1.50 m: open space
+[floor_height_map-1] [INFO] [1795941229.803698246] [height_map_3d]: 3D map: 105160 voxels shown, 304 scans used, 0 TF misses, floor fix -0.29 m
+[floor_search_route-6] [INFO] [1795941233.243800710] [search_route]: STOP home: SUCCEEDED
+[floor_search_route-6] [INFO] [1795941236.080591278] [search_route]: SEARCH ROUTE DONE: 2/2 stops reached, home reached, flew 28.7 m in 105 s
+[floor_height_map-1] [INFO] [1795941240.370588748] [height_map_3d]: 3D map: 105338 voxels shown, 317 scans used, 0 TF misses, floor fix -0.26 m
+[floor_manager-4] [INFO] [1795941241.395892706] [floor_manager]: looking for stairs on this floor (z 0.0 m) in the 3D map...
+[floor_manager-4] [INFO] [1795941241.891891330] [floor_manager]: STAIRS FOUND: 3.2 m rise, 2.9 m wide, heading 7 deg, bottom at (4.5, 5.1), opening above -> floor z 3.2 m
+[floor_manager-4] [INFO] [1795941241.894937842] [floor_manager]: flying to the foot of the stairs (3.5, 5.0) with Nav2
+[height_planner-3] [INFO] [1795941245.648771377] [height_planner]: HEIGHT 1.50 -> 1.50 m: SQUEEZED, holding height: ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941246.694875738] [height_planner]: HEIGHT 1.50 -> 1.50 m: open space
+[height_planner-3] [INFO] [1795941246.915653272] [height_planner]: HEIGHT 1.51 -> 1.51 m: SQUEEZED, holding height: ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941251.251479780] [height_planner]: HEIGHT 1.52 -> 1.50 m: open space
+[floor_height_map-1] [INFO] [1795941252.351693495] [height_map_3d]: 3D map: 105890 voxels shown, 331 scans used, 0 TF misses, floor fix -0.25 m
+[floor_height_map-1] [INFO] [1795941262.907376059] [height_map_3d]: 3D map: 106248 voxels shown, 343 scans used, 0 TF misses, floor fix -0.24 m
+[floor_manager-4] [INFO] [1795941270.113360642] [floor_manager]: 2D map paused for the climb
+[floor_manager-4] [INFO] [1795941270.113785048] [floor_manager]: CLIMBING up the stairs: 20 waypoints, to floor level z 3.2 m
+[floor_height_map-1] [INFO] [1795941273.374167252] [height_map_3d]: 3D map: 107806 voxels shown, 360 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941285.308033223] [height_map_3d]: 3D map: 112565 voxels shown, 374 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941295.809378889] [height_map_3d]: 3D map: 120583 voxels shown, 389 scans used, 0 TF misses, floor fix -0.20 m
+[floor_manager-4] [WARN] [1795941302.564743338] [floor_manager]: no clear solid floor found next to the stairs: staying here
+[floor_manager-4] [INFO] [1795941302.565502532] [floor_manager]: FLOOR 2 REACHED (floor level z 3.0 m, was 0.0 m)
+[floor_search_route-6] [INFO] [1795941302.567776513] [search_route]: search route reset for floor 2 (home = landing spot 8.9, 5.6)
+[floor_manager-4] [INFO] [1795941302.567770398] [floor_manager]: 2D map running again
+[floor_manager-4] [INFO] [1795941302.571385656] [floor_manager]: fixed frame kept: map -> odom was (-0.13, 0.04, -2.4 deg)
+[floor_manager-4] [INFO] [1795941302.572117361] [floor_manager]: new 2D map started for this floor (slam_toolbox reset)
+[height_planner-3] [INFO] [1795941302.689566265] [height_planner]: HEIGHT 4.71 -> 5.55 m: fly higher: obstacle 1.95 m high below
+[height_planner-3] [INFO] [1795941304.364502869] [height_planner]: HEIGHT 5.13 -> 5.13 m: SQUEEZED, holding height: obstacle 0.95 m high below, ceiling 1.75 m above
+[floor_height_map-1] [INFO] [1795941306.266045040] [height_map_3d]: 3D map: 126824 voxels shown, 401 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941308.515314247] [height_planner]: HEIGHT 5.08 -> 4.55 m: fly higher: obstacle 0.95 m high below
+[height_planner-3] [INFO] [1795941316.125566917] [height_planner]: HEIGHT 4.55 -> 4.55 m: SQUEEZED, holding height: obstacle 0.95 m high below, ceiling 1.95 m above
+[floor_height_map-1] [INFO] [1795941318.064895071] [height_map_3d]: 3D map: 128913 voxels shown, 414 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941321.627625109] [height_planner]: HEIGHT 4.56 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941321.835316703] [height_planner]: HEIGHT 4.56 -> 5.35 m: fly higher: obstacle 1.75 m high below
+[height_planner-3] [INFO] [1795941322.047303868] [height_planner]: HEIGHT 4.55 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941322.452995931] [height_planner]: HEIGHT 4.54 -> 4.54 m: SQUEEZED, holding height: obstacle 2.25 m high below
+[height_planner-3] [INFO] [1795941322.652858357] [height_planner]: HEIGHT 4.54 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941328.517998439] [height_map_3d]: 3D map: 133083 voxels shown, 427 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941338.949903606] [height_map_3d]: 3D map: 138918 voxels shown, 442 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941339.757106549] [height_planner]: HEIGHT 4.50 -> 4.65 m: fly higher: obstacle 1.05 m high below
+[height_planner-3] [INFO] [1795941339.959823376] [height_planner]: HEIGHT 4.50 -> 4.50 m: SQUEEZED, holding height: obstacle 2.25 m high below, ceiling 2.95 m above
+[height_planner-3] [INFO] [1795941340.156347283] [height_planner]: HEIGHT 4.51 -> 4.65 m: fly higher: obstacle 1.05 m high below
+[height_planner-3] [INFO] [1795941340.358508936] [height_planner]: HEIGHT 4.51 -> 4.51 m: SQUEEZED, holding height: obstacle 2.25 m high below, ceiling 2.95 m above
+[height_planner-3] [INFO] [1795941340.786401530] [height_planner]: HEIGHT 4.51 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941346.891613488] [height_planner]: HEIGHT 4.50 -> 4.55 m: fly higher: obstacle 0.95 m high below
+[floor_height_map-1] [INFO] [1795941350.841810992] [height_map_3d]: 3D map: 146457 voxels shown, 458 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941351.037929680] [height_planner]: HEIGHT 4.55 -> 4.55 m: SQUEEZED, holding height: obstacle 0.95 m high below, ceiling 1.85 m above
+[floor_victims-2] [WARN] [1795941352.956959362] [victim_detector]: VICTIM 4 FOUND (lying) on floor 2 at x=4.78 y=-2.26, 0.44 m from nearest true victim
+[height_planner-3] [INFO] [1795941354.400377312] [height_planner]: HEIGHT 4.53 -> 4.75 m: fly higher: obstacle 1.15 m high below
+[height_planner-3] [INFO] [1795941356.467388059] [height_planner]: HEIGHT 4.74 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941361.270477055] [height_map_3d]: 3D map: 159913 voxels shown, 470 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941363.337255046] [height_planner]: HEIGHT 4.51 -> 4.55 m: fly higher: obstacle 0.95 m high below
+[height_planner-3] [INFO] [1795941363.945945180] [height_planner]: HEIGHT 4.52 -> 4.52 m: SQUEEZED, holding height: obstacle 0.95 m high below, ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941365.400896903] [height_planner]: HEIGHT 4.53 -> 4.55 m: fly higher: obstacle 0.95 m high below
+[height_planner-3] [INFO] [1795941365.809441320] [height_planner]: HEIGHT 4.53 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941371.734308066] [height_map_3d]: 3D map: 166423 voxels shown, 484 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941373.571122385] [height_planner]: HEIGHT 4.51 -> 4.51 m: SQUEEZED, holding height: ceiling 1.05 m above
+[height_planner-3] [INFO] [1795941373.794334048] [height_planner]: HEIGHT 4.50 -> 4.50 m: open space
+[floor_victims-2] [WARN] [1795941375.908774400] [victim_detector]: VICTIM 5 FOUND (sitting) on floor 2 at x=-0.66 y=-2.63, 0.38 m from nearest true victim
+[floor_height_map-1] [INFO] [1795941383.563695996] [height_map_3d]: 3D map: 175119 voxels shown, 499 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941388.543625862] [height_planner]: HEIGHT 4.50 -> 5.05 m: fly higher: obstacle 1.45 m high below
+[height_planner-3] [INFO] [1795941388.984388012] [height_planner]: HEIGHT 4.51 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941392.701824445] [height_planner]: HEIGHT 4.50 -> 4.50 m: SQUEEZED, holding height: obstacle 0.65 m high below, ceiling 1.65 m above
+[height_planner-3] [INFO] [1795941392.898955655] [height_planner]: HEIGHT 4.49 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941393.969286191] [height_map_3d]: 3D map: 183937 voxels shown, 513 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941396.026526117] [height_planner]: HEIGHT 4.49 -> 4.49 m: SQUEEZED, holding height: ceiling 1.35 m above
+[height_planner-3] [INFO] [1795941396.227404051] [height_planner]: HEIGHT 4.49 -> 4.50 m: open space
+[floor_victims-2] [WARN] [1795941400.234989881] [victim_detector]: VICTIM 6 FOUND (lying) on floor 2 at x=-3.58 y=5.42, 0.12 m from nearest true victim
+[floor_height_map-1] [INFO] [1795941404.398470148] [height_map_3d]: 3D map: 193533 voxels shown, 529 scans used, 0 TF misses, floor fix -0.20 m
+[floor_search_route-6] [INFO] [1795941405.291044961] [search_route]: SEARCH ROUTE PLAN: map split into 4 areas, 97% of the floor already seen while exploring, 4 stops cover 100% of the rest, route 25.5 m (planned in 1.3 s)
+[floor_search_route-6] [INFO] [1795941405.291609507] [search_route]:   stop 1: (-3.2, 0.9) in area 1
+[floor_search_route-6] [INFO] [1795941405.291958424] [search_route]:   stop 2: (-2.0, 4.5) in area 3
+[floor_search_route-6] [INFO] [1795941405.292280774] [search_route]:   stop 3: (2.0, 4.5) in area 4
+[floor_search_route-6] [INFO] [1795941405.292625616] [search_route]:   stop 4: (6.0, 0.1) in area 2
+[floor_search_route-6] [INFO] [1795941405.301360025] [search_route]: == stop 1/4 (area 1): (-3.2, 0.9) ==
+[height_planner-3] [INFO] [1795941406.628365367] [height_planner]: HEIGHT 4.51 -> 4.51 m: SQUEEZED, holding height: obstacle 2.25 m high below, ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941412.025783915] [height_planner]: HEIGHT 4.51 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941412.235514715] [height_planner]: HEIGHT 4.52 -> 4.52 m: SQUEEZED, holding height: ceiling 0.95 m above
+[floor_search_route-6] [INFO] [1795941414.354557632] [search_route]: STOP stop 1/4 (area 1): SUCCEEDED
+[height_planner-3] [INFO] [1795941414.546592501] [height_planner]: HEIGHT 4.53 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941414.782207723] [height_map_3d]: 3D map: 198444 voxels shown, 543 scans used, 0 TF misses, floor fix -0.20 m
+[floor_search_route-6] [INFO] [1795941417.751720060] [search_route]: == stop 2/4 (area 3): (-2.0, 4.5) ==
+[height_planner-3] [INFO] [1795941419.723158817] [height_planner]: HEIGHT 4.49 -> 4.49 m: SQUEEZED, holding height: ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941425.543492618] [height_planner]: HEIGHT 4.48 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941425.756341526] [height_planner]: HEIGHT 4.48 -> 4.48 m: SQUEEZED, holding height: ceiling 1.35 m above
+[height_planner-3] [INFO] [1795941425.964267955] [height_planner]: HEIGHT 4.49 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941426.592506994] [height_map_3d]: 3D map: 201648 voxels shown, 560 scans used, 0 TF misses, floor fix -0.20 m
+[floor_search_route-6] [INFO] [1795941430.904782864] [search_route]: STOP stop 2/4 (area 3): SUCCEEDED
+[floor_search_route-6] [INFO] [1795941433.765203971] [search_route]: == stop 3/4 (area 4): (2.0, 4.5) ==
+[floor_height_map-1] [INFO] [1795941436.933471540] [height_map_3d]: 3D map: 203089 voxels shown, 575 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941439.823109949] [height_planner]: HEIGHT 4.48 -> 4.65 m: fly higher: obstacle 1.05 m high below
+[height_planner-3] [INFO] [1795941440.020141338] [height_planner]: HEIGHT 4.48 -> 4.48 m: SQUEEZED, holding height: obstacle 1.05 m high below, ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941440.826228384] [height_planner]: HEIGHT 4.50 -> 4.25 m: fly lower: ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941441.686329064] [height_planner]: HEIGHT 4.42 -> 4.42 m: SQUEEZED, holding height: obstacle 1.05 m high below, ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941443.353464842] [height_planner]: HEIGHT 4.38 -> 4.65 m: fly higher: obstacle 1.05 m high below
+[height_planner-3] [INFO] [1795941444.371971816] [height_planner]: HEIGHT 4.51 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941444.587359001] [height_planner]: HEIGHT 4.54 -> 4.25 m: fly lower: ceiling 1.85 m above
+[height_planner-3] [INFO] [1795941444.801141510] [height_planner]: HEIGHT 4.55 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941447.325596366] [height_map_3d]: 3D map: 204623 voxels shown, 590 scans used, 0 TF misses, floor fix -0.20 m
+[floor_search_route-6] [INFO] [1795941448.020036400] [search_route]: STOP stop 3/4 (area 4): SUCCEEDED
+[floor_search_route-6] [INFO] [1795941451.352575949] [search_route]: == stop 4/4 (area 2): (6.0, 0.1) ==
+[floor_height_map-1] [INFO] [1795941459.231530183] [height_map_3d]: 3D map: 206440 voxels shown, 605 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941460.719649820] [height_planner]: HEIGHT 4.49 -> 4.49 m: SQUEEZED, holding height: obstacle 0.25 m high below, ceiling 0.95 m above
+[height_planner-3] [INFO] [1795941461.122661600] [height_planner]: HEIGHT 4.49 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941462.688497825] [height_planner]: HEIGHT 4.51 -> 4.51 m: SQUEEZED, holding height: obstacle 0.75 m high below, ceiling 1.35 m above
+[height_planner-3] [INFO] [1795941468.046801340] [height_planner]: HEIGHT 4.52 -> 4.85 m: fly higher: obstacle 1.25 m high below
+[height_planner-3] [INFO] [1795941468.484528000] [height_planner]: HEIGHT 4.54 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941470.060196021] [height_map_3d]: 3D map: 207411 voxels shown, 617 scans used, 0 TF misses, floor fix -0.20 m
+[floor_search_route-6] [INFO] [1795941471.505904846] [search_route]: STOP stop 4/4 (area 2): SUCCEEDED
+[floor_search_route-6] [INFO] [1795941474.206861881] [search_route]: == home: (8.8, 5.7) ==
+[height_planner-3] [INFO] [1795941478.169117825] [height_planner]: HEIGHT 4.51 -> 4.75 m: fly higher: obstacle 1.15 m high below
+[height_planner-3] [INFO] [1795941479.215202180] [height_planner]: HEIGHT 4.63 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941480.036450132] [height_planner]: HEIGHT 4.67 -> 4.75 m: fly higher: obstacle 1.15 m high below
+[height_planner-3] [INFO] [1795941480.442623781] [height_planner]: HEIGHT 4.63 -> 4.63 m: SQUEEZED, holding height: obstacle 1.15 m high below, ceiling 1.55 m above
+[floor_height_map-1] [INFO] [1795941480.467425931] [height_map_3d]: 3D map: 209572 voxels shown, 634 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941486.257372700] [height_planner]: HEIGHT 4.62 -> 4.50 m: open space
+[height_planner-3] [INFO] [1795941486.867186273] [height_planner]: HEIGHT 4.58 -> 4.58 m: SQUEEZED, holding height: obstacle 1.15 m high below, ceiling 2.15 m above
+[height_planner-3] [INFO] [1795941487.088973116] [height_planner]: HEIGHT 4.56 -> 4.50 m: open space
+[floor_height_map-1] [INFO] [1795941492.279385003] [height_map_3d]: 3D map: 209956 voxels shown, 649 scans used, 0 TF misses, floor fix -0.20 m
+[height_planner-3] [INFO] [1795941495.772983553] [height_planner]: HEIGHT 4.50 -> 4.50 m: SQUEEZED, holding height: obstacle 2.15 m high below, ceiling 1.45 m above
+[floor_search_route-6] [INFO] [1795941496.852847915] [search_route]: STOP home: SUCCEEDED
+[height_planner-3] [INFO] [1795941497.030197063] [height_planner]: HEIGHT 4.49 -> 5.05 m: fly higher: obstacle 1.45 m high below
+[height_planner-3] [INFO] [1795941497.657918982] [height_planner]: HEIGHT 4.54 -> 4.54 m: SQUEEZED, holding height: obstacle 1.45 m high below, ceiling 1.35 m above
+[height_planner-3] [INFO] [1795941498.864677226] [height_planner]: HEIGHT 4.60 -> 5.05 m: fly higher: obstacle 1.45 m high below
+[floor_search_route-6] [INFO] [1795941499.470432419] [search_route]: SEARCH ROUTE DONE: 4/4 stops reached, home reached, flew 23.9 m in 94 s
+[floor_height_map-1] [INFO] [1795941502.653125511] [height_map_3d]: 3D map: 210234 voxels shown, 664 scans used, 0 TF misses, floor fix -0.20 m
+[map_view-5] [INFO] [1795941503.507219874] [map_view]: 3D view: see-through (glass)
+[map_view-5] [INFO] [1795941504.482851355] [map_view]: 3D view: see-through (glass)
+[map_view-5] [INFO] [1795941505.483220052] [map_view]: 3D view: see-through (glass)
+[height_planner-3] [INFO] [1795941507.233077097] [height_planner]: HEIGHT 5.05 -> 5.05 m: SQUEEZED, holding height: obstacle 2.05 m high below, ceiling 2.85 m above
+[height_planner-3] [INFO] [1795941508.491700743] [height_planner]: HEIGHT 5.05 -> 5.05 m: fly higher: obstacle 1.45 m high below
+[floor_height_map-1] [INFO] [1795941510.457435395] [height_map_3d]: saved 245157 points to /home/kisha/slam_drone/maps/map3d_20261129_083829.ply
+[height_planner-3] [INFO] [1795941511.438451263] [height_planner]: HEIGHT 5.05 -> 5.05 m: SQUEEZED, holding height: obstacle 2.05 m high below, ceiling 2.85 m above
+[height_planner-3] [INFO] [1795941513.135353184] [height_planner]: HEIGHT 5.04 -> 5.05 m: fly higher: obstacle 1.45 m high below
+[floor_height_map-1] [INFO] [1795941513.157397643] [height_map_3d]: 3D map: 210373 voxels shown, 680 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941525.182223920] [height_map_3d]: 3D map: 213054 voxels shown, 694 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941535.865370396] [height_map_3d]: 3D map: 219215 voxels shown, 707 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941546.476708986] [height_map_3d]: 3D map: 222730 voxels shown, 723 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941558.382113672] [height_map_3d]: 3D map: 224695 voxels shown, 738 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941568.560129251] [height_map_3d]: 3D map: 225410 voxels shown, 757 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941578.732460284] [height_map_3d]: 3D map: 227151 voxels shown, 775 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941590.355114225] [height_map_3d]: 3D map: 227686 voxels shown, 793 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941600.417056490] [height_map_3d]: 3D map: 227760 voxels shown, 812 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941610.483976453] [height_map_3d]: 3D map: 227808 voxels shown, 831 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941622.046409300] [height_map_3d]: 3D map: 227846 voxels shown, 851 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941632.112214650] [height_map_3d]: 3D map: 227869 voxels shown, 869 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941642.193348569] [height_map_3d]: 3D map: 227897 voxels shown, 885 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941653.801173140] [height_map_3d]: 3D map: 227910 voxels shown, 904 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941663.953439315] [height_map_3d]: 3D map: 227937 voxels shown, 921 scans used, 0 TF misses, floor fix -0.20 m
+[floor_height_map-1] [INFO] [1795941674.062901639] [height_map_3d]: 3D map: 227956 voxels shown, 940 scans used, 0 TF misses, floor fix -0.20 m

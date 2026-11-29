@@ -1,0 +1,77 @@
+[INFO] [1795948167.323522611] [search_route]: search_route ready: recording the flight path, waiting for /search_route/start
+[INFO] [1795948582.184358844] [search_route]: SEARCH ROUTE PLAN: map split into 3 areas, 0% of the floor already seen while exploring, 13 stops cover 96% of the rest, route 61.5 m (planned in 7.1 s) | old fixed 9-stop tour from here: 75.0 m -> 18% shorter
+[INFO] [1795948582.186009267] [search_route]:   stop 1: (6.5, -4.3) in area 1
+[INFO] [1795948582.186744350] [search_route]:   stop 2: (3.7, -4.7) in area 1
+[INFO] [1795948582.187357816] [search_route]:   stop 3: (4.9, -2.3) in area 1
+[INFO] [1795948582.187749963] [search_route]:   stop 4: (5.7, 0.5) in area 3
+[INFO] [1795948582.188153189] [search_route]:   stop 5: (6.1, 4.9) in area 3
+[INFO] [1795948582.188736269] [search_route]:   stop 6: (3.3, 5.7) in area 3
+[INFO] [1795948582.189744003] [search_route]:   stop 7: (-4.3, 6.1) in area 3
+[INFO] [1795948582.190158852] [search_route]:   stop 8: (-6.3, 4.5) in area 3
+[INFO] [1795948582.190587689] [search_route]:   stop 9: (-8.3, 3.3) in area 3
+[INFO] [1795948582.190965563] [search_route]:   stop 10: (-6.3, -1.5) in area 3
+[INFO] [1795948582.191300568] [search_route]:   stop 11: (-6.3, -4.3) in area 2
+[INFO] [1795948582.191685616] [search_route]:   stop 12: (-4.3, -4.7) in area 2
+[INFO] [1795948582.192212747] [search_route]:   stop 13: (-3.5, -0.7) in area 3
+[INFO] [1795948582.243011688] [search_route]: == stop 1/13 (area 1): (6.5, -4.3) ==
+[INFO] [1795948609.598978361] [search_route]: STOP stop 1/13 (area 1): SUCCEEDED
+[INFO] [1795948609.602040087] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948625.191200347] [search_route]: == stop 2/13 (area 1): (3.7, -4.7) ==
+[INFO] [1795948639.946049647] [search_route]: STOP stop 2/13 (area 1): SUCCEEDED
+[INFO] [1795948639.948272309] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948655.526713829] [search_route]: == stop 3/13 (area 1): (4.9, -2.3) ==
+[INFO] [1795948670.380903343] [search_route]: STOP stop 3/13 (area 1): SUCCEEDED
+[INFO] [1795948670.382927858] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948686.185899895] [search_route]: == stop 4/13 (area 3): (5.7, 0.5) ==
+[INFO] [1795948694.038531554] [search_route]: STOP stop 4/13 (area 3): SUCCEEDED
+[INFO] [1795948694.040878847] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948709.685886780] [search_route]: == stop 5/13 (area 3): (6.1, 4.9) ==
+[INFO] [1795948721.772913198] [search_route]: STOP stop 5/13 (area 3): SUCCEEDED
+[INFO] [1795948721.774655343] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948737.418077495] [search_route]: == stop 6/13 (area 3): (3.3, 5.7) ==
+[INFO] [1795948748.501666877] [search_route]: STOP stop 6/13 (area 3): SUCCEEDED
+[INFO] [1795948748.504342016] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948764.147459971] [search_route]: == stop 7/13 (area 3): (-4.3, 6.1) ==
+[INFO] [1795948784.317858917] [search_route]: STOP stop 7/13 (area 3): SUCCEEDED
+[INFO] [1795948784.320851761] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948799.964835411] [search_route]: == stop 8/13 (area 3): (-6.3, 4.5) ==
+[INFO] [1795948806.227127590] [search_route]: STOP stop 8/13 (area 3): SUCCEEDED
+[INFO] [1795948806.229028699] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948821.801155968] [search_route]: == stop 9/13 (area 3): (-8.3, 3.3) ==
+[INFO] [1795948827.756396397] [search_route]: STOP stop 9/13 (area 3): SUCCEEDED
+[INFO] [1795948827.759825675] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948843.299210913] [search_route]: == stop 10/13 (area 3): (-6.3, -1.5) ==
+[INFO] [1795948859.567170505] [search_route]: STOP stop 10/13 (area 3): SUCCEEDED
+[INFO] [1795948859.569447423] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948875.318517432] [search_route]: == stop 11/13 (area 2): (-6.3, -4.3) ==
+[INFO] [1795948884.879719204] [search_route]: STOP stop 11/13 (area 2): SUCCEEDED
+[INFO] [1795948884.881710759] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948900.526342127] [search_route]: == stop 12/13 (area 2): (-4.3, -4.7) ==
+[INFO] [1795948907.880868946] [search_route]: STOP stop 12/13 (area 2): SUCCEEDED
+[INFO] [1795948907.886346350] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948923.616431108] [search_route]: == stop 13/13 (area 3): (-3.5, -0.7) ==
+[INFO] [1795948956.173960650] [search_route]: STOP stop 13/13 (area 3): SUCCEEDED
+[INFO] [1795948956.176215224] [search_route]:    turning around for 13 s (camera looks ahead only)
+[INFO] [1795948971.721201449] [search_route]: == home: (-0.1, -0.1) ==
+[INFO] [1795948980.373572717] [search_route]: STOP home: SUCCEEDED
+[INFO] [1795948984.055692415] [search_route]: SEARCH ROUTE DONE: 13/13 stops reached, home reached, flew 58.1 m in 402 s
+Traceback (most recent call last):
+  File "/home/kisha/slam_drone/install/drone_search/lib/drone_search/search_route", line 33, in <module>
+    sys.exit(load_entry_point('drone-search', 'console_scripts', 'search_route')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kisha/slam_drone/build/drone_search/drone_search/search_route_node.py", line 350, in main
+    rclpy.spin(n)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException
+[ros2run]: Process exited with failure 1

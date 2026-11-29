@@ -1,0 +1,109 @@
+[INFO] [launch]: All log files can be found below /home/kisha/.ros/log/2026-11-28-19-26-09-977830-HpHyperXomen-12602
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [people_tracker-1]: process started with pid [12609]
+[INFO] [cloud_people_filter-2]: process started with pid [12610]
+[INFO] [height_map_node-3]: process started with pid [12611]
+[INFO] [victim_detector_node-4]: process started with pid [12612]
+[INFO] [search_route-5]: process started with pid [12613]
+[victim_detector_node-4] [INFO] [1795893970.703317597] [victim_detector]: Victim detector running (waiting for /map_3d)
+[cloud_people_filter-2] [INFO] [1795893970.766017486] [cloud_people_filter]: people filter up: /lidar_3d/points -> /lidar_3d/points_static
+[people_tracker-1] [INFO] [1795893970.766772046] [dynamic_tracker]: dynamic_tracker up: waiting for /map and /scan
+[height_map_node-3] [INFO] [1795893970.874420254] [height_map_3d]: 3D map: listening on /lidar_3d/points_static, map frame 'map'
+[search_route-5] [INFO] [1795893971.066807608] [search_route]: search_route ready: recording the flight path, waiting for /search_route/start
+[height_map_node-3] [INFO] [1795893971.780642826] [height_map_3d]: 3D map: 0 voxels shown, 0 scans used, 0 TF misses, floor fix +0.00 m
+[people_tracker-1] [INFO] [1795893971.785887773] [dynamic_tracker]: map copy ready; refreshed every 2 s, tracked people kept out of it
+[height_map_node-3] [WARN] [1795893972.107322531] [height_map_3d]: waiting for PX4 odometry on /fmu/out/vehicle_odometry
+[height_map_node-3] [INFO] [1795893983.414995372] [height_map_3d]: 3D map: 8467 voxels shown, 14 scans used, 0 TF misses, floor fix -0.09 m
+[height_map_node-3] [INFO] [1795893994.364134822] [height_map_3d]: 3D map: 9735 voxels shown, 32 scans used, 0 TF misses, floor fix -0.07 m
+[height_map_node-3] [INFO] [1795894004.580283936] [height_map_3d]: 3D map: 11724 voxels shown, 49 scans used, 0 TF misses, floor fix -0.04 m
+[height_map_node-3] [INFO] [1795894014.977937248] [height_map_3d]: 3D map: 15033 voxels shown, 64 scans used, 0 TF misses, floor fix -0.06 m
+[people_tracker-1] [WARN] [1795894025.831439170] [dynamic_tracker]: DYNAMIC OBSTACLE #1 detected at (8.3, 3.4)
+[height_map_node-3] [INFO] [1795894025.987314993] [height_map_3d]: 3D map: 16826 voxels shown, 81 scans used, 0 TF misses, floor fix -0.05 m
+[cloud_people_filter-2] /home/kisha/slam_drone/build/drone_dynamic/drone_dynamic/filter_core.py:30: RuntimeWarning: invalid value encountered in matmul
+[cloud_people_filter-2]   along = v @ d
+[people_tracker-1] [INFO] [1795894028.908847148] [dynamic_tracker]: DYNAMIC OBSTACLE #1 at (8.3, 3.4) moving 0.31 m/s
+[people_tracker-1] [INFO] [1795894029.014759513] [dynamic_tracker]: DYNAMIC OBSTACLE #1 out of sight
+[victim_detector_node-4] [WARN] [1795894032.138108882] [victim_detector]: VICTIM 1 FOUND (sitting) at x=6.94 y=-2.44, 0.09 m from nearest true victim
+[height_map_node-3] [INFO] [1795894036.258652001] [height_map_3d]: 3D map: 19160 voxels shown, 97 scans used, 0 TF misses, floor fix -0.04 m
+[height_map_node-3] [INFO] [1795894046.636487428] [height_map_3d]: 3D map: 21230 voxels shown, 113 scans used, 0 TF misses, floor fix -0.02 m
+[height_map_node-3] [INFO] [1795894057.622110765] [height_map_3d]: 3D map: 23507 voxels shown, 129 scans used, 0 TF misses, floor fix -0.06 m
+[people_tracker-1] [WARN] [1795894060.591476555] [dynamic_tracker]: DYNAMIC OBSTACLE #2 detected at (10.6, 3.4)
+[cloud_people_filter-2] [INFO] [1795894060.901238331] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 70224 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795894063.660927600] [dynamic_tracker]: DYNAMIC OBSTACLE #2 at (10.5, 3.4) moving 0.41 m/s
+[people_tracker-1] [INFO] [1795894063.829470382] [dynamic_tracker]: DYNAMIC OBSTACLE #2 out of sight
+[height_map_node-3] [INFO] [1795894067.827064832] [height_map_3d]: 3D map: 24870 voxels shown, 146 scans used, 0 TF misses, floor fix -0.03 m
+[height_map_node-3] [INFO] [1795894078.131440367] [height_map_3d]: 3D map: 30525 voxels shown, 162 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894088.588580541] [height_map_3d]: 3D map: 32206 voxels shown, 177 scans used, 0 TF misses, floor fix -0.04 m
+[height_map_node-3] [INFO] [1795894098.851094927] [height_map_3d]: 3D map: 32623 voxels shown, 194 scans used, 0 TF misses, floor fix -0.03 m
+[height_map_node-3] [INFO] [1795894109.596357826] [height_map_3d]: 3D map: 37187 voxels shown, 213 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894119.920758060] [height_map_3d]: 3D map: 37387 voxels shown, 227 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894130.341502984] [height_map_3d]: 3D map: 38406 voxels shown, 239 scans used, 0 TF misses, floor fix -0.08 m
+[victim_detector_node-4] [WARN] [1795894137.358086869] [victim_detector]: VICTIM 2 FOUND (sitting) at x=1.83 y=10.31, 0.19 m from nearest true victim
+[height_map_node-3] [INFO] [1795894141.558579053] [height_map_3d]: 3D map: 43036 voxels shown, 251 scans used, 0 TF misses, floor fix -0.09 m
+[height_map_node-3] [INFO] [1795894151.871933728] [height_map_3d]: 3D map: 46767 voxels shown, 267 scans used, 0 TF misses, floor fix -0.04 m
+[height_map_node-3] [INFO] [1795894162.194252237] [height_map_3d]: 3D map: 47314 voxels shown, 283 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894173.406254384] [height_map_3d]: 3D map: 48065 voxels shown, 299 scans used, 0 TF misses, floor fix -0.04 m
+[height_map_node-3] [INFO] [1795894183.663318342] [height_map_3d]: 3D map: 50329 voxels shown, 315 scans used, 0 TF misses, floor fix -0.06 m
+[height_map_node-3] [INFO] [1795894194.183560973] [height_map_3d]: 3D map: 54904 voxels shown, 328 scans used, 0 TF misses, floor fix -0.05 m
+[victim_detector_node-4] [WARN] [1795894196.270944717] [victim_detector]: VICTIM 3 FOUND (lying) at x=12.91 y=2.47, 0.09 m from nearest true victim
+[height_map_node-3] [INFO] [1795894205.222896657] [height_map_3d]: 3D map: 61748 voxels shown, 347 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894215.760667947] [height_map_3d]: 3D map: 62819 voxels shown, 361 scans used, 0 TF misses, floor fix -0.06 m
+[height_map_node-3] [INFO] [1795894226.271188047] [height_map_3d]: 3D map: 62958 voxels shown, 374 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894237.573591271] [height_map_3d]: 3D map: 63173 voxels shown, 386 scans used, 0 TF misses, floor fix -0.07 m
+[height_map_node-3] [INFO] [1795894247.865345401] [height_map_3d]: 3D map: 64071 voxels shown, 402 scans used, 0 TF misses, floor fix -0.07 m
+[height_map_node-3] [INFO] [1795894258.216533907] [height_map_3d]: 3D map: 68692 voxels shown, 417 scans used, 0 TF misses, floor fix -0.04 m
+[search_route-5] [INFO] [1795894260.803558817] [search_route]: SEARCH ROUTE PLAN: map split into 6 areas, 96% of the floor already seen while exploring, 3 stops cover 96% of the rest, route 38.8 m (planned in 1.8 s)
+[search_route-5] [INFO] [1795894260.804063710] [search_route]:   stop 1: (-2.3, 9.3) in area 5
+[search_route-5] [INFO] [1795894260.804399457] [search_route]:   stop 2: (0.9, 9.3) in area 6
+[search_route-5] [INFO] [1795894260.804724352] [search_route]:   stop 3: (11.3, 2.5) in area 3
+[search_route-5] [INFO] [1795894260.818820217] [search_route]: == stop 1/3 (area 5): (-2.3, 9.3) ==
+[search_route-5] [INFO] [1795894264.772578963] [search_route]: STOP stop 1/3 (area 5): SUCCEEDED
+[search_route-5] [INFO] [1795894267.636683607] [search_route]: == stop 2/3 (area 6): (0.9, 9.3) ==
+[height_map_node-3] [INFO] [1795894269.227911664] [height_map_3d]: 3D map: 70374 voxels shown, 433 scans used, 0 TF misses, floor fix -0.03 m
+[victim_detector_node-4] [WARN] [1795894277.718296858] [victim_detector]: VICTIM 4 FOUND (lying) at x=-1.99 y=12.62, 0.32 m from nearest true victim
+[height_map_node-3] [INFO] [1795894279.764444657] [height_map_3d]: 3D map: 71083 voxels shown, 446 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894290.069646537] [height_map_3d]: 3D map: 72114 voxels shown, 462 scans used, 0 TF misses, floor fix -0.05 m
+[search_route-5] [INFO] [1795894292.490421443] [search_route]: STOP stop 2/3 (area 6): SUCCEEDED
+[search_route-5] [INFO] [1795894295.300522356] [search_route]: == stop 3/3 (area 3): (11.3, 2.5) ==
+[height_map_node-3] [INFO] [1795894301.222377985] [height_map_3d]: 3D map: 73066 voxels shown, 475 scans used, 0 TF misses, floor fix -0.03 m
+[height_map_node-3] [INFO] [1795894311.561201327] [height_map_3d]: 3D map: 73535 voxels shown, 490 scans used, 0 TF misses, floor fix -0.04 m
+[height_map_node-3] [INFO] [1795894321.769936195] [height_map_3d]: 3D map: 73994 voxels shown, 507 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894332.741884084] [height_map_3d]: 3D map: 74241 voxels shown, 524 scans used, 0 TF misses, floor fix -0.08 m
+[height_map_node-3] [INFO] [1795894343.216492656] [height_map_3d]: 3D map: 74480 voxels shown, 535 scans used, 0 TF misses, floor fix -0.06 m
+[search_route-5] [INFO] [1795894348.320109062] [search_route]: STOP stop 3/3 (area 3): SUCCEEDED
+[search_route-5] [INFO] [1795894351.034133142] [search_route]: == home: (-0.1, -0.1) ==
+[height_map_node-3] [INFO] [1795894353.639636010] [height_map_3d]: 3D map: 75603 voxels shown, 546 scans used, 0 TF misses, floor fix -0.05 m
+[height_map_node-3] [INFO] [1795894364.070286734] [height_map_3d]: 3D map: 76531 voxels shown, 562 scans used, 0 TF misses, floor fix -0.04 m
+[height_map_node-3] [INFO] [1795894375.113436916] [height_map_3d]: 3D map: 76563 voxels shown, 574 scans used, 0 TF misses, floor fix -0.06 m
+[height_map_node-3] [INFO] [1795894385.655755154] [height_map_3d]: 3D map: 76616 voxels shown, 590 scans used, 0 TF misses, floor fix -0.09 m
+[search_route-5] [INFO] [1795894385.675417647] [search_route]: STOP home: SUCCEEDED
+[search_route-5] [INFO] [1795894388.348162861] [search_route]: SEARCH ROUTE DONE: 3/3 stops reached, home reached, flew 39.0 m in 128 s
+[height_map_node-3] [INFO] [1795894394.392873577] [height_map_3d]: saved 118420 points to /home/kisha/slam_drone/maps/map3d_20261128_193314.ply
+[height_map_node-3] [INFO] [1795894396.693744686] [height_map_3d]: 3D map: 76627 voxels shown, 603 scans used, 0 TF misses, floor fix -0.04 m
+[people_tracker-1] [WARN] [1795894400.097526850] [dynamic_tracker]: DYNAMIC OBSTACLE #3 detected at (6.9, -2.6)
+[cloud_people_filter-2] [INFO] [1795894400.300293055] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 113652 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795894403.321292822] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795894406.458939347] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.01 m/s
+[height_map_node-3] [INFO] [1795894407.827843926] [height_map_3d]: 3D map: 76628 voxels shown, 617 scans used, 0 TF misses, floor fix -0.02 m
+[people_tracker-1] [INFO] [1795894409.569675011] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795894412.763734228] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795894415.901971943] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[cloud_people_filter-2] [INFO] [1795894415.957988274] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 151671 points of people kept out of the 3D map so far
+[height_map_node-3] [INFO] [1795894418.198849264] [height_map_3d]: 3D map: 76628 voxels shown, 635 scans used, 0 TF misses, floor fix -0.08 m
+[people_tracker-1] [INFO] [1795894418.995139693] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795894422.123961398] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.01 m/s
+[people_tracker-1] [INFO] [1795894425.212320819] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.01 m/s
+[people_tracker-1] [INFO] [1795894428.318845098] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[height_map_node-3] [INFO] [1795894428.513431413] [height_map_3d]: 3D map: 76628 voxels shown, 653 scans used, 0 TF misses, floor fix -0.07 m
+[people_tracker-1] [INFO] [1795894432.000680184] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[cloud_people_filter-2] [INFO] [1795894432.096766691] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 190151 points of people kept out of the 3D map so far
+[people_tracker-1] [INFO] [1795894435.076538075] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.01 m/s
+[people_tracker-1] [INFO] [1795894438.149796736] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[height_map_node-3] [INFO] [1795894439.390939306] [height_map_3d]: 3D map: 76628 voxels shown, 671 scans used, 0 TF misses, floor fix -0.06 m
+[people_tracker-1] [INFO] [1795894441.282570561] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.01 m/s
+[people_tracker-1] [INFO] [1795894444.409276560] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.01 m/s
+[people_tracker-1] [INFO] [1795894447.565411677] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.01 m/s
+[cloud_people_filter-2] [INFO] [1795894447.684569099] [cloud_people_filter]: PEOPLE FILTER: 1 people in view now (max 1), 227521 points of people kept out of the 3D map so far
+[height_map_node-3] [INFO] [1795894449.746648702] [height_map_3d]: 3D map: 76628 voxels shown, 686 scans used, 0 TF misses, floor fix -0.02 m
+[people_tracker-1] [INFO] [1795894450.715048741] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
+[people_tracker-1] [INFO] [1795894453.835082587] [dynamic_tracker]: DYNAMIC OBSTACLE #3 at (6.8, -2.6) moving 0.00 m/s
