@@ -1,0 +1,5 @@
+floor 1 exploration: 108 s
+floor 1 search route: 108 s
+stairs found + climb: 68 s
+floor 2 exploration + search route: 196 s
+total mission: 480 s

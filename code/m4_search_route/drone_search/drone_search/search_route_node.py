@@ -54,6 +54,7 @@ class SearchRoute(Node):
         p('base_frame', 'base_link')
         p('plan_cell', 0.2)
         p('see_radius', 5.0)
+        p('see_min', 0.0)                  # M6: floor closer than this is not 'seen' (3D LiDAR blind spot)
         p('stop_clearance', 0.8)
         p('travel_clearance', 0.5)
         p('door_split', 1.0)
@@ -68,7 +69,7 @@ class SearchRoute(Node):
         p('fixed_tour_xy', [0.0])          # old hand-written tour, only for the comparison print
         p('out_dir', os.path.expanduser('~/slam_drone/maps'))
         g = lambda n: self.get_parameter(n).value
-        self.P = {n: g(n) for n in ['map_frame', 'base_frame', 'plan_cell', 'see_radius',
+        self.P = {n: g(n) for n in ['map_frame', 'base_frame', 'plan_cell', 'see_radius', 'see_min',
                                     'stop_clearance', 'travel_clearance', 'door_split',
                                     'cover_goal', 'min_gain_m2', 'max_stops', 'home_xy',
                                     'goal_timeout', 'pause_at_stop', 'record_spacing',
@@ -141,7 +142,7 @@ class SearchRoute(Node):
                             see_radius=self.P['see_radius'], stop_clear=self.P['stop_clearance'],
                             travel_clear=self.P['travel_clearance'], door_split=self.P['door_split'],
                             cover_goal=self.P['cover_goal'], min_gain_m2=self.P['min_gain_m2'],
-                            max_stops=self.P['max_stops'])
+                            max_stops=self.P['max_stops'], see_min=self.P['see_min'])
         dt = time.time() - t0
         fx = list(self.P['fixed_tour_xy'])
         cmp_txt = ''

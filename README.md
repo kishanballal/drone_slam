@@ -18,6 +18,7 @@ Stack: Ubuntu 24.04 (WSL2) · ROS 2 Jazzy · Gazebo Harmonic · PX4 v1.17 SITL �
 | M3 | Search and rescue: explore, build a 3D LiDAR map, detect victims (lying / sitting), drop pins on the map | `code/m3_victims` | `code/m3_victims/demo/run_m3_demo.bat gui` |
 | M4 | The drone plans its own search route from its map: splits it into rooms, picks the fewest stops that see the unseen floor, visits each once in the shortest order (TSP) | `code/m4_search_route` | `code/m4_search_route/demo/run_m4_demo.bat gui` |
 | M5 | New rescue-site building with 3 walking people + 5 still victims: people tracked live and kept out of the 3D map, own search route, victims pinned | `code/m5_dynamic_world` | `code/m5_dynamic_world/demo/run_m5_demo.bat gui` |
+| M6 | Two-floor building: flight height changes by itself (low ceiling, rubble), finds the stairs, climbs them, maps floor 2, 6 victims on both floors | `code/m6_multi_floor` | `code/m6_multi_floor/demo/run_m6_demo.bat` |
 | M5+ | Bring-your-own building: give it any Gazebo world file + a start spot, the drone explores, maps, plans its route and pins victims there | `code/m5_dynamic_world` | `code/m5_dynamic_world/demo/run_custom_world.bat sample_office.sdf "4,4" ... gui` |
 
 ## M3 result (final run, Nov 23, 2026)
@@ -76,6 +77,20 @@ sun and ground. Tested on `sample_office.sdf` (L-shaped office, 6 rooms, 20 x 18
 | Mission time | exploration 265 s + search route 132 s = 397 s |
 
 Files: `media/custom/sample_office/` (victims.csv, route plan, 2D + 3D maps, run log, RViz screenshot).
+
+## M6 result (Nov 29, 2026): two floors and stairs
+16 x 12 m two-storey `two_floor_site`: a 1.9 m dropped ceiling and a 1.1 m rubble pile on floor 1, a straight stair under
+an opening in the slab, 3 victims per floor, GPS off.
+
+| | M6 |
+|---|---|
+| Victims | all 6 found (3 per floor), 0.08-0.39 m error, no false pins |
+| Flight height | 1.25 m under the low ceiling, higher over the rubble, 1.5 m elsewhere, chosen from the 3D map |
+| Stairs | found in the 3D map, climbed in 68 s, new 2D map on floor 2 |
+| Search routes | floor 1: 2/2 stops, floor 2: 4/4 stops, both back home |
+| Mission time | 480 s |
+
+Files: `media/m6/`.
 
 ## Videos
 Demo videos are larger than GitHub's 100 MB limit, so they are attached to the GitHub Releases of this repo.

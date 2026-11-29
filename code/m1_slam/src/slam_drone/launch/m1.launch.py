@@ -76,7 +76,7 @@ def setup(context):
             '/lidar_3d/points@sensor_msgs/msg/PointCloud2[gz.msgs.PointCloudPacked',
             f'{scan_gz}@sensor_msgs/msg/LaserScan[gz.msgs.LaserScan',
         ],
-        remappings=[(scan_gz, '/scan')],
+        remappings=[(scan_gz, context.launch_configurations.get('scan_out', '/scan'))],
     ))
 
     # Static sensor transforms (same offsets as M0)

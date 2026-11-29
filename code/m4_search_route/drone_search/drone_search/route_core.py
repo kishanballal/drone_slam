@@ -118,9 +118,10 @@ def segment_areas(g, door_split=1.0, min_area=2.0):
 
 # --- 3. coverage --------------------------------------------------------------
 class Visibility:
-    def __init__(self, g, see_radius=4.5, target_step=2):
+    def __init__(self, g, see_radius=4.5, target_step=2, see_min=0.0):
         self.g = g
         self.R = see_radius
+        self.Rmin = see_min       # M6: the 3D LiDAR cannot see the floor right under the drone
         self.blocked = g.cls == OCC
         t = np.argwhere(g.cls == FREE)
         self.targets = t[(t[:, 0] % target_step == 0) & (t[:, 1] % target_step == 0)]
@@ -131,7 +132,7 @@ class Visibility:
         g = self.g
         p = (np.array([r, c]) + 0.5) * g.cell
         d = np.sqrt(((self.txy - p) ** 2).sum(axis=1))
-        near = np.nonzero(d <= self.R)[0]
+        near = np.nonzero((d <= self.R) & (d >= self.Rmin))[0]
         out = np.zeros(len(self.targets), bool)
         if len(near) == 0:
             return out
@@ -349,11 +350,11 @@ def _two_opt(D, start, end, mid):
 # --- all together --------------------------------------------------------------
 def plan_route(g, start_xy, home_xy=(0.0, 0.0), flown_xy=(), see_radius=5.0,
                stop_clear=0.8, travel_clear=0.5, door_split=1.0, cover_goal=0.95,
-               min_gain_m2=1.0, max_stops=12, reach_options=(0.0, 12.0, 6.0)):
+               min_gain_m2=1.0, max_stops=12, reach_options=(0.0, 12.0, 6.0), see_min=0.0):
     """Returns a dict with stops (x, y, area) in visiting order, path, lengths and stats.
     Tries the cover with a few `reach_options` (0 = ignore distance) and keeps the shortest tour."""
     lab, n_areas = segment_areas(g, door_split)
-    vis = Visibility(g, see_radius)
+    vis = Visibility(g, see_radius, see_min=see_min)
     flown = [g.to_cell(x, y) for x, y in flown_xy]
     s = g.snap(*start_xy, travel_clear) or g.to_cell(*start_xy)
     e = g.snap(*home_xy, travel_clear) or g.to_cell(*home_xy)
