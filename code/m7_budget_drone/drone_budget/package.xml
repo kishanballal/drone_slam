@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>drone_budget</name>
+  <version>0.7.0</version>
+  <description>M7: Build C budget drone. Depth camera (OAK-D Lite-like) replaces the 3D LiDAR for the 3D map and victims.</description>
+  <maintainer email="kishan@example.com">Kishan Ballal</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>sensor_msgs_py</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>slam_drone_m3</exec_depend>
+  <exec_depend>drone_vslam</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

@@ -19,6 +19,8 @@ Stack: Ubuntu 24.04 (WSL2) · ROS 2 Jazzy · Gazebo Harmonic · PX4 v1.17 SITL �
 | M4 | The drone plans its own search route from its map: splits it into rooms, picks the fewest stops that see the unseen floor, visits each once in the shortest order (TSP) | `code/m4_search_route` | `code/m4_search_route/demo/run_m4_demo.bat gui` |
 | M5 | New rescue-site building with 3 walking people + 5 still victims: people tracked live and kept out of the 3D map, own search route, victims pinned | `code/m5_dynamic_world` | `code/m5_dynamic_world/demo/run_m5_demo.bat gui` |
 | M6 | Two-floor building: flight height changes by itself (low ceiling, rubble), finds the stairs, climbs them, maps floor 2, 6 victims on both floors | `code/m6_multi_floor` | `code/m6_multi_floor/demo/run_m6_demo.bat` |
+| M7 | Build C budget drone (about ₹1.31 lakh): LD19-class 2D LiDAR + OAK-D Lite-class depth camera, **no 3D LiDAR**; the depth camera makes the 3D map and finds victims, Raspberry Pi 5 rates | `code/m7_budget_drone` | `code/m7_budget_drone/demo/run_m7_demo.bat` |
+| M8 | Build D camera-only drone (about ₹60k): depth camera + optical-flow sensor, **no LiDAR at all**; the camera makes the 2D scan, the 2D map, the 3D map and finds victims; position from the flow sensor | `code/m8_camera_only` | `code/m8_camera_only/demo/run_m8_demo.bat` |
 | M5+ | Bring-your-own building: give it any Gazebo world file + a start spot, the drone explores, maps, plans its route and pins victims there | `code/m5_dynamic_world` | `code/m5_dynamic_world/demo/run_custom_world.bat sample_office.sdf "4,4" ... gui` |
 
 ## M3 result (final run, Nov 23, 2026)
@@ -92,8 +94,27 @@ an opening in the slab, 3 victims per floor, GPS off.
 
 Files: `media/m6/`.
 
+## M7 and M8 results (Nov 29, 2026): cheaper hardware, same mission
+Same building and 4 victims as M3/M4, GPS off, self-planned search route. These test whether the low-cost
+builds from the hardware design can still do the job.
+
+| | M4: 3D LiDAR | M7: Build C, 2D LiDAR + depth camera | M8: Build D, camera + flow sensor only |
+|---|---|---|---|
+| Victims | 4/4, 0.05-0.18 m | 4/4, 0.15-0.27 m | 4/4, 0.12-0.25 m, plus 1 false pin |
+| Exploration | 126 s | 242 s | 365 s (hit the 6 min limit) |
+| Search route | 124 s | 392 s, 13 stops, one slow turn at each | 402 s, 13/13 stops, 58 m |
+| Total mission | 250 s | 634 s (about 50 % of the 21 min battery) | 778 s (about 58 % of the 22 min battery) |
+
+The depth camera only looks ahead (73°), so the route visits every room and the drone turns once at each stop.
+In M8 the camera also replaces the LiDAR: points at flight height become a 69°, 5 m scan, and a small
+odometry mapper (`cam_mapper`) builds the 2D map from it. slam_toolbox kept dropping the camera scans, so it is
+not used for mapping there. Position comes from a simulated MTF-01 flow sensor (1.5 % scale error, noise,
+heading drift); it drifted 0.24 m over the whole flight. Files: `media/m7/`, `media/m8/`.
+
 ## Videos
 Demo videos are larger than GitHub's 100 MB limit, so they are attached to the GitHub Releases of this repo.
+Locally they are in `media/videos_final/` (one per milestone) and `media/crash_lessons/` (two failed runs that
+taught us something: the M2c crash at the end, and M6 run 2 landing into the stairwell).
 
 ## Run it
 Each milestone folder has a `GUIDE.md` or `demo/` folder. The `.bat` files open Windows Terminal tabs in WSL,
